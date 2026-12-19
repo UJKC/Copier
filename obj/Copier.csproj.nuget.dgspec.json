@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\UDAI KC\\OneDrive\\Desktop\\documents\\Copier\\Copier.csproj": {}
+    "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj": {}
   },
   "projects": {
-    "C:\\Users\\UDAI KC\\OneDrive\\Desktop\\documents\\Copier\\Copier.csproj": {
+    "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\UDAI KC\\OneDrive\\Desktop\\documents\\Copier\\Copier.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj",
         "projectName": "Copier",
-        "projectPath": "C:\\Users\\UDAI KC\\OneDrive\\Desktop\\documents\\Copier\\Copier.csproj",
-        "packagesPath": "C:\\Users\\UDAI KC\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\UDAI KC\\OneDrive\\Desktop\\documents\\Copier\\obj\\",
+        "projectPath": "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\HP\\Documents\\Copier\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\UDAI KC\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -37,7 +43,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -65,12 +72,6 @@
               "target": "Package",
               "version": "[11.3.0, )"
             },
-            "Microsoft.NET.ILLink.Tasks": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[8.0.7, )",
-              "autoReferenced": true
-            },
             "YamlDotNet": {
               "target": "Package",
               "version": "[16.3.0, )"
@@ -90,15 +91,15 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
-              "version": "[8.0.7, 8.0.7]"
+              "version": "[8.0.11, 8.0.11]"
             },
             {
               "name": "Microsoft.NETCore.App.Runtime.win-x64",
-              "version": "[8.0.7, 8.0.7]"
+              "version": "[8.0.11, 8.0.11]"
             },
             {
               "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
-              "version": "[8.0.7, 8.0.7]"
+              "version": "[8.0.11, 8.0.11]"
             }
           ],
           "frameworkReferences": {
@@ -106,7 +107,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       },
       "runtimes": {

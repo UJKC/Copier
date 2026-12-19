@@ -4,8 +4,6 @@
         Title="Copier App"
         Background="#CCBBDFFF"
         ExtendClientAreaToDecorationsHint="True"
-        ExtendClientAreaChromeHints="NoChrome"
-        ExtendClientAreaTitleBarHeightHint="-1"
         SystemDecorations="Full"
         Width="600" Height="400">
 

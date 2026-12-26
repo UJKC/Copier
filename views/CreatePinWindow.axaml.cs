@@ -16,6 +16,7 @@ namespace copier.Views
 
         private TextBox _pinBox;
         private Button _saveButton;
+        private TextBox _limit;
 
         public CreatePinWindow(string configPath)
         {
@@ -27,6 +28,8 @@ namespace copier.Views
 
             // ✅ THIS IS HOW AVALONIA WORKS
             _pinBox = this.FindControl<TextBox>("PinBox");
+            _limit = this.FindControl<TextBox>("CopierLimit");
+
             Dispatcher.UIThread.Post(() =>
             {
                 _pinBox.Focus();
@@ -56,11 +59,18 @@ namespace copier.Views
                 return;
             }
 
+            if (!int.TryParse(_limit.Text, out int copierLimit) || copierLimit <= 0)
+            {
+                AppFileLogger.AddText("Invalid copier limit");
+                return;
+            }
+
             try
             {
                 var config = new CopierConfig
                 {
-                    Password = _pinBox.Text
+                    Password = _pinBox.Text,
+                    Limit = int.Parse(_limit.Text)
                 };
                 AppFileLogger.AddText("New Copier Config Object");
 

@@ -18,6 +18,8 @@
         <TextBox x:Name="PinBox"
                  PasswordChar="●"/>
 
+        <TextBox x:Name="CopierLimit"/>
+
          <Button x:Name="SaveButton"
                 Content="Save PIN"
                 HorizontalAlignment="Center"

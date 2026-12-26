@@ -226,7 +226,9 @@ namespace copier.Services
 
             var itemsPanel = _window.FindControl<StackPanel>("ItemsPanel")!;
 
-            var entryPanel = _entryManager.CreateEntryPanel(title, text, _window);
+            int uniquekey = _entryManager.GenerateUniqueKey();
+
+            var entryPanel = _entryManager.CreateEntryPanel(title, text, uniquekey, _window);
             itemsPanel.Children.Add(entryPanel);
 
             _entryManager.ReorderPanels(itemsPanel);

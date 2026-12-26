@@ -21,6 +21,9 @@
                  PasswordChar="●"
                  HorizontalAlignment="Stretch"/>
 
+        <TextBox x:Name="CopierLimit"
+                 HorizontalAlignment="Stretch"/>
+
         <!-- Error text -->
         <TextBlock x:Name="ErrorText"
                    Foreground="Red"

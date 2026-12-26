@@ -13,10 +13,25 @@ namespace copier.Services
     public class EntryPanelState
     {
         public bool IsPinned { get; set; } = false;
+        public int UniqueKey { get; init; }
     }
 
     public class EntryManager
     {
+        private List<int> privatekeys = new List<int>(1024);
+
+        public int GenerateUniqueKey()
+        {
+            for (int i = 0; i < 1024; i++)
+            {
+                if (!privatekeys.Contains(i))
+                {
+                    return i;
+                }
+            }
+            return 0;
+        }
+
         public EntryManager(List<StackPanel> allEntryPanels)
         {
             this.Panels = allEntryPanels;
@@ -32,6 +47,7 @@ namespace copier.Services
         public StackPanel CreateEntryPanel(
             string title,
             string text,
+            int uniquekey,
             Window window)
         {
             var titleText = new TextBlock
@@ -58,6 +74,7 @@ namespace copier.Services
             var editButton = new Button { Content = "Edit", Width = 60 };
             var pinButton = new Button { Content = "Pin", Width = 60 };
             var removeButton = new Button { Content = "Remove", Width = 60 };
+            var uniqueText = new TextBlock { Text = uniquekey.ToString(),HorizontalAlignment = HorizontalAlignment.Left};
 
             // Let each button stretch evenly
             copyButton.HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Stretch;
@@ -78,6 +95,7 @@ namespace copier.Services
             buttonPanel.Children.Add(editButton);
             buttonPanel.Children.Add(pinButton);
             buttonPanel.Children.Add(removeButton);
+            buttonPanel.Children.Add(uniqueText);
 
             // Entry panel
             var entryPanel = new StackPanel
@@ -90,7 +108,7 @@ namespace copier.Services
             entryPanel.Children.Add(buttonPanel);
 
             // Attach state object so we can persist pin status
-            entryPanel.Tag = new EntryPanelState { IsPinned = false };
+            entryPanel.Tag = new EntryPanelState { IsPinned = false, UniqueKey = uniquekey};
 
             // copy event
             copyButton.Click += async (_, _) =>
@@ -161,6 +179,7 @@ namespace copier.Services
             };
 
             // Add to internal list (Panels). Caller may also choose to add it to UI container.
+            privatekeys.Add(uniquekey);
             Panels.Add(entryPanel);
             return entryPanel;
         }
@@ -176,7 +195,8 @@ namespace copier.Services
                 {
                     Title = (panel.Children[0] as TextBlock)?.Text ?? "",
                     Text = (panel.Children[1] as TextBox)?.Text ?? "",
-                    IsPinned = state?.IsPinned ?? false
+                    IsPinned = state?.IsPinned ?? false,
+                    UniqueKey = state?.UniqueKey ?? 0
                 };
             }).ToList();
 
@@ -194,7 +214,7 @@ namespace copier.Services
             // Create panels
             foreach (var entry in entries)
             {
-                var panel = CreateEntryPanel(entry.Title, entry.Text, window);
+                var panel = CreateEntryPanel(entry.Title, entry.Text, entry.UniqueKey, window);
 
                 // restore pinned state
                 if (panel.Tag is EntryPanelState state)

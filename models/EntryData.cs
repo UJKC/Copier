@@ -7,5 +7,7 @@ namespace copier.Models
 
         // New property for "Pin to Top"
         public bool IsPinned { get; set; } = false;
+        public bool IsSelected { get; set; } = false;
+        public int UniqueKey { get; init; }
     }
 }

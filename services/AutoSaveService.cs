@@ -53,7 +53,7 @@ namespace copier.Services
             }
             catch
             {
-                // optionally log
+                AppFileLogger.AddText("Error loading the Saved Json");
             }
         }
 

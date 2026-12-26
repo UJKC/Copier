@@ -38,6 +38,7 @@ namespace copier.Views
 
             // Create the EntryManager once and reuse it (shares the allEntryPanels list)
             entryManager = new EntryManager(allEntryPanels);
+            AppFileLogger.AddText("EntryManager loaded all panel");
             settingsWindow = new SettingsWindow(CopierConfigPath.GetRootConfigPath());
             AppFileLogger.AddText("Entry Manager Object Created!");
             uiManager = new UIManager(this, entryManager, allEntryPanels);
@@ -96,6 +97,7 @@ namespace copier.Views
             stack.Children.Clear();
             allEntryPanels.Clear();
             entryManager.Panels.Clear();
+            entryManager.removeAllUniqueKey();
         }
 
         private void Remove_Click(object? sender, RoutedEventArgs e)
@@ -106,6 +108,12 @@ namespace copier.Views
                 if (btn.Tag is StackPanel entryPanel)
                 {
                     var stack = this.FindControl<StackPanel>("ItemsPanel")!;
+
+                    // Remove private key
+                    if (entryPanel.Tag is EntryPanelState state)
+                    {
+                        entryManager.removeUniqueKey(state.UniqueKey);
+                    }
 
                     // Remove from UI
                     stack.Children.Remove(entryPanel);

@@ -18,27 +18,38 @@ namespace copier.Services
 
     public class EntryManager
     {
-        private List<int> privatekeys = new List<int>(1024);
+        private readonly CopierConfig _config;
+        private readonly int limit;
+        private readonly HashSet<int> privatekeys = new();
+
+        // Shared external list (MainWindow passes its allEntryPanels here)
+        public List<StackPanel> Panels { get; }
 
         public int GenerateUniqueKey()
         {
-            for (int i = 0; i < 1024; i++)
+            for (int i = 0; i < limit; i++)
             {
                 if (!privatekeys.Contains(i))
-                {
                     return i;
-                }
             }
-            return 0;
+            return -1;
+        }
+
+        public void removeUniqueKey(int uniquekey) {
+            this.privatekeys.Remove(uniquekey);
+        }
+
+        public void removeAllUniqueKey() {
+            this.privatekeys.Clear();
         }
 
         public EntryManager(List<StackPanel> allEntryPanels)
         {
             this.Panels = allEntryPanels;
+            _config = CopierConfigService.Load(CopierConfigPath.GetRootConfigPath());
+            limit = _config.Limit;
+            privatekeys = new HashSet<int>(limit);
         }
-
-        // Shared external list (MainWindow passes its allEntryPanels here)
-        public List<StackPanel> Panels { get; }
 
         /// <summary>
         /// Create a UI StackPanel representing an entry.
@@ -210,6 +221,7 @@ namespace copier.Services
             AppFileLogger.AddText("Loading Each");
             Panels.Clear();
             itemsPanel.Children.Clear();
+            this.privatekeys.Clear();
 
             // Create panels
             foreach (var entry in entries)

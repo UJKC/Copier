@@ -1,84 +1,2230 @@
-2026-05-26 01:05:16 - Hello
-2026-05-26 01:05:16 - Entry Manager Object Created!
-2026-05-26 01:05:16 - Selected Panel: 
-2026-05-26 01:05:16 - Is Update Possible: True
-2026-05-26 01:05:16 - UI Manager Object Created!
-2026-05-26 01:05:16 - Auto Save Service Object Created!
-2026-05-26 01:05:16 - Search Service Object Created!
-2026-05-26 01:05:16 - keyboard Manager Object Created!
-2026-05-26 01:05:16 - Auto Loading in Progress!
-2026-05-26 01:05:16 - Loading!
-2026-05-26 01:05:16 - Loading Each
-2026-05-26 01:05:16 - Reordering!
-2026-05-26 01:05:16 - Loaded Each!
-2026-05-26 01:05:16 - Loaded!
-2026-05-26 01:05:16 - Auto loading complete!
-2026-05-26 01:05:16 - No of Panel: 0
-2026-05-26 01:05:19 - Handling Key Up!
-2026-05-26 01:05:19 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:19 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:19 - Update Selection in Progress!
-2026-05-26 01:05:19 - Updated Selection!
-2026-05-26 01:05:19 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:19 - Update Selection in Progress!
-2026-05-26 01:05:19 - Updated Selection!
-2026-05-26 01:05:20 - Handling Key Up!
-2026-05-26 01:05:20 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:20 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:20 - Update Selection in Progress!
-2026-05-26 01:05:20 - Updated Selection!
-2026-05-26 01:05:20 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:20 - Update Selection in Progress!
-2026-05-26 01:05:20 - Updated Selection!
-2026-05-26 01:05:21 - Handling Key Up!
-2026-05-26 01:05:21 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:21 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:21 - Update Selection in Progress!
-2026-05-26 01:05:21 - Updated Selection!
-2026-05-26 01:05:21 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:21 - Update Selection in Progress!
-2026-05-26 01:05:21 - Updated Selection!
-2026-05-26 01:05:22 - Handling Key Up!
-2026-05-26 01:05:22 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:22 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:22 - Update Selection in Progress!
-2026-05-26 01:05:22 - Updated Selection!
-2026-05-26 01:05:22 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:22 - Update Selection in Progress!
-2026-05-26 01:05:22 - Updated Selection!
-2026-05-26 01:05:23 - Handling Key Up!
-2026-05-26 01:05:23 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:23 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:23 - Update Selection in Progress!
-2026-05-26 01:05:23 - Updated Selection!
-2026-05-26 01:05:23 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:23 - Update Selection in Progress!
-2026-05-26 01:05:23 - Updated Selection!
-2026-05-26 01:05:27 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:27 - Update Selection in Progress!
-2026-05-26 01:05:27 - Updated Selection!
-2026-05-26 01:05:49 - Handling Key Up!
-2026-05-26 01:05:49 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:49 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:49 - Update Selection in Progress!
-2026-05-26 01:05:49 - Updated Selection!
-2026-05-26 01:05:49 - Set Selectd Panel came here! As it is not null making it null
-2026-05-26 01:05:49 - Update Selection in Progress!
-2026-05-26 01:05:49 - Updated Selection!
-2026-05-26 01:05:51 - Handling Key Up!
-2026-05-26 01:05:51 - Var Selected: 
-2026-05-26 01:05:51 - Here1
-2026-05-26 01:05:51 - Import
-2026-05-26 01:05:51 - Here2
-2026-05-26 01:05:51 - Here3
-2026-05-26 01:05:51 - Here4
-2026-05-26 01:05:51 - Here5
-2026-05-26 01:05:51 - Here6
-2026-05-26 01:05:51 - Here7
-2026-05-26 01:05:51 - Here8
-2026-05-26 01:05:51 - Here9
-2026-05-26 01:05:51 - Here10
-2026-05-26 01:06:00 - Loading Each
-2026-05-26 01:06:00 - Reordering!
-2026-05-26 01:06:00 - Loaded Each!
-2026-05-26 01:06:16 - Auto Save in Progress!
+2026-12-26 18:21:15 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:21:15 - Loaded Limit: 25
+2026-12-26 18:21:21 - Hello
+2026-12-26 18:21:21 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:21:21 - Loaded Limit: 25
+2026-12-26 18:21:21 - EntryManager loaded all panel
+2026-12-26 18:21:21 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:21:21 - Loaded Limit: 25
+2026-12-26 18:21:21 - Entry Manager Object Created!
+2026-12-26 18:21:21 - Selected Panel: 
+2026-12-26 18:21:21 - Is Update Possible: True
+2026-12-26 18:21:21 - UI Manager Object Created!
+2026-12-26 18:21:21 - Auto Save Service Object Created!
+2026-12-26 18:21:21 - Search Service Object Created!
+2026-12-26 18:21:21 - keyboard Manager Object Created!
+2026-12-26 18:21:21 - Auto Loading in Progress!
+2026-12-26 18:21:21 - Loading!
+2026-12-26 18:21:21 - Loading Each
+2026-12-26 18:21:21 - Reordering!
+2026-12-26 18:21:21 - Loaded Each!
+2026-12-26 18:21:21 - Loaded!
+2026-12-26 18:21:21 - Auto loading complete!
+2026-12-26 18:21:21 - No of Panel: 0
+2026-12-26 18:21:25 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:25 - Update Selection in Progress!
+2026-12-26 18:21:25 - Updated Selection!
+2026-12-26 18:21:25 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:25 - Update Selection in Progress!
+2026-12-26 18:21:25 - Updated Selection!
+2026-12-26 18:21:26 - Handling Key Up!
+2026-12-26 18:21:26 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:27 - Handling Key Up!
+2026-12-26 18:21:27 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:27 - Handling Key Up!
+2026-12-26 18:21:27 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:29 - Handling Key Up!
+2026-12-26 18:21:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:29 - Handling Key Up!
+2026-12-26 18:21:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:29 - Handling Key Up!
+2026-12-26 18:21:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:29 - Handling Key Up!
+2026-12-26 18:21:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:31 - Reordering!
+2026-12-26 18:21:31 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:31 - Update Selection in Progress!
+2026-12-26 18:21:31 - Updated Selection!
+2026-12-26 18:21:58 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:58 - Update Selection in Progress!
+2026-12-26 18:21:58 - Updated Selection!
+2026-12-26 18:21:58 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:21:58 - Update Selection in Progress!
+2026-12-26 18:21:58 - Updated Selection!
+2026-12-26 18:22:00 - Handling Key Up!
+2026-12-26 18:22:00 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:00 - Handling Key Up!
+2026-12-26 18:22:00 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:00 - Handling Key Up!
+2026-12-26 18:22:00 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:01 - Handling Key Up!
+2026-12-26 18:22:01 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:02 - Handling Key Up!
+2026-12-26 18:22:02 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:02 - Handling Key Up!
+2026-12-26 18:22:02 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:02 - Handling Key Up!
+2026-12-26 18:22:02 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:04 - Handling Key Up!
+2026-12-26 18:22:04 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:04 - Handling Key Up!
+2026-12-26 18:22:04 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:05 - Handling Key Up!
+2026-12-26 18:22:05 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:06 - Reordering!
+2026-12-26 18:22:06 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:06 - Update Selection in Progress!
+2026-12-26 18:22:06 - Updated Selection!
+2026-12-26 18:22:08 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:08 - Update Selection in Progress!
+2026-12-26 18:22:08 - Updated Selection!
+2026-12-26 18:22:08 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:08 - Update Selection in Progress!
+2026-12-26 18:22:08 - Updated Selection!
+2026-12-26 18:22:10 - Handling Key Up!
+2026-12-26 18:22:10 - Var Selected: 
+2026-12-26 18:22:10 - Here1
+2026-12-26 18:22:10 - Here2
+2026-12-26 18:22:10 - Here3
+2026-12-26 18:22:10 - Here4
+2026-12-26 18:22:10 - Here5
+2026-12-26 18:22:10 - Here6
+2026-12-26 18:22:10 - Here7
+2026-12-26 18:22:10 - Here8
+2026-12-26 18:22:10 - Here9
+2026-12-26 18:22:10 - Here10
+2026-12-26 18:22:10 - Handling Key Up!
+2026-12-26 18:22:10 - Var Selected: 
+2026-12-26 18:22:10 - Here1
+2026-12-26 18:22:10 - Here2
+2026-12-26 18:22:10 - Here3
+2026-12-26 18:22:10 - Here4
+2026-12-26 18:22:10 - Here5
+2026-12-26 18:22:10 - Here6
+2026-12-26 18:22:10 - Here7
+2026-12-26 18:22:10 - Here8
+2026-12-26 18:22:10 - Here9
+2026-12-26 18:22:10 - Here10
+2026-12-26 18:22:10 - Handling Key Up!
+2026-12-26 18:22:10 - Var Selected: 
+2026-12-26 18:22:10 - Here1
+2026-12-26 18:22:10 - Here2
+2026-12-26 18:22:10 - Here3
+2026-12-26 18:22:10 - Here4
+2026-12-26 18:22:10 - Here5
+2026-12-26 18:22:10 - Here6
+2026-12-26 18:22:10 - Here7
+2026-12-26 18:22:10 - Here8
+2026-12-26 18:22:10 - Here9
+2026-12-26 18:22:10 - Here10
+2026-12-26 18:22:10 - Handling Key Up!
+2026-12-26 18:22:10 - Var Selected: 
+2026-12-26 18:22:10 - Here1
+2026-12-26 18:22:10 - Here2
+2026-12-26 18:22:10 - Here3
+2026-12-26 18:22:10 - Here4
+2026-12-26 18:22:10 - Here5
+2026-12-26 18:22:10 - Here6
+2026-12-26 18:22:10 - Here7
+2026-12-26 18:22:10 - Here8
+2026-12-26 18:22:10 - Here9
+2026-12-26 18:22:10 - Here10
+2026-12-26 18:22:12 - Handling Key Up!
+2026-12-26 18:22:12 - Var Selected: 
+2026-12-26 18:22:12 - Here1
+2026-12-26 18:22:12 - Here2
+2026-12-26 18:22:12 - Here3
+2026-12-26 18:22:12 - Here4
+2026-12-26 18:22:12 - Here5
+2026-12-26 18:22:12 - Here6
+2026-12-26 18:22:12 - Here7
+2026-12-26 18:22:12 - Here8
+2026-12-26 18:22:12 - Here9
+2026-12-26 18:22:12 - Here10
+2026-12-26 18:22:12 - Handling Key Up!
+2026-12-26 18:22:12 - Var Selected: 
+2026-12-26 18:22:12 - Here1
+2026-12-26 18:22:12 - Here2
+2026-12-26 18:22:12 - Here3
+2026-12-26 18:22:12 - Here4
+2026-12-26 18:22:12 - Here5
+2026-12-26 18:22:12 - Here6
+2026-12-26 18:22:12 - Here7
+2026-12-26 18:22:12 - Here8
+2026-12-26 18:22:12 - Here9
+2026-12-26 18:22:12 - Here10
+2026-12-26 18:22:13 - Handling Key Up!
+2026-12-26 18:22:13 - Var Selected: 
+2026-12-26 18:22:13 - Here1
+2026-12-26 18:22:13 - Here2
+2026-12-26 18:22:13 - Here3
+2026-12-26 18:22:13 - Here4
+2026-12-26 18:22:13 - Here5
+2026-12-26 18:22:13 - Here6
+2026-12-26 18:22:13 - Here7
+2026-12-26 18:22:13 - Here8
+2026-12-26 18:22:13 - Here9
+2026-12-26 18:22:13 - Here10
+2026-12-26 18:22:13 - Handling Key Up!
+2026-12-26 18:22:13 - Var Selected: 
+2026-12-26 18:22:13 - Here1
+2026-12-26 18:22:13 - Here2
+2026-12-26 18:22:13 - Here3
+2026-12-26 18:22:13 - Here4
+2026-12-26 18:22:13 - Here5
+2026-12-26 18:22:13 - Here6
+2026-12-26 18:22:13 - Here7
+2026-12-26 18:22:13 - Here8
+2026-12-26 18:22:13 - Here9
+2026-12-26 18:22:13 - Here10
+2026-12-26 18:22:13 - Handling Key Up!
+2026-12-26 18:22:13 - Var Selected: 
+2026-12-26 18:22:13 - Here1
+2026-12-26 18:22:13 - Here2
+2026-12-26 18:22:13 - Here3
+2026-12-26 18:22:13 - Here4
+2026-12-26 18:22:13 - Here5
+2026-12-26 18:22:13 - Here6
+2026-12-26 18:22:13 - Here7
+2026-12-26 18:22:13 - Here8
+2026-12-26 18:22:13 - Here9
+2026-12-26 18:22:13 - Here10
+2026-12-26 18:22:15 - Reordering!
+2026-12-26 18:22:15 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:22:15 - Update Selection in Progress!
+2026-12-26 18:22:15 - Updated Selection!
+2026-12-26 18:22:16 - Auto Save in Progress!
+2026-12-26 18:22:16 - Closing!
+2026-12-26 18:22:20 - Return before Save!
+2026-12-26 18:22:20 - Config saved to: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:22:20 - Saved Limit: 2
+2026-12-26 18:22:20 - Return after Save!
+2026-12-26 18:22:20 - Hello
+2026-12-26 18:22:20 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:22:20 - Loaded Limit: 2
+2026-12-26 18:22:20 - EntryManager loaded all panel
+2026-12-26 18:22:20 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:22:20 - Loaded Limit: 2
+2026-12-26 18:22:20 - Entry Manager Object Created!
+2026-12-26 18:22:20 - Selected Panel: 
+2026-12-26 18:22:20 - Is Update Possible: True
+2026-12-26 18:22:20 - UI Manager Object Created!
+2026-12-26 18:22:20 - Auto Save Service Object Created!
+2026-12-26 18:22:20 - Search Service Object Created!
+2026-12-26 18:22:20 - keyboard Manager Object Created!
+2026-12-26 18:22:20 - Auto Loading in Progress!
+2026-12-26 18:22:20 - Loading!
+2026-12-26 18:22:20 - Loading Each
+2026-12-26 18:22:20 - Reordering!
+2026-12-26 18:22:20 - Loaded Each!
+2026-12-26 18:22:20 - Loaded!
+2026-12-26 18:22:20 - Auto loading complete!
+2026-12-26 18:22:20 - No of Panel: 2
+2026-12-26 18:24:42 - Auto Save in Progress!
+2026-12-26 18:24:47 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:24:47 - Loaded Limit: 2
+2026-12-26 18:24:53 - Hello
+2026-12-26 18:24:53 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:24:53 - Loaded Limit: 2
+2026-12-26 18:24:53 - EntryManager loaded all panel
+2026-12-26 18:24:53 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:24:53 - Loaded Limit: 2
+2026-12-26 18:24:53 - Entry Manager Object Created!
+2026-12-26 18:24:53 - Selected Panel: 
+2026-12-26 18:24:53 - Is Update Possible: True
+2026-12-26 18:24:53 - UI Manager Object Created!
+2026-12-26 18:24:53 - Auto Save Service Object Created!
+2026-12-26 18:24:53 - Search Service Object Created!
+2026-12-26 18:24:53 - keyboard Manager Object Created!
+2026-12-26 18:24:53 - Auto Loading in Progress!
+2026-12-26 18:24:53 - Loading!
+2026-12-26 18:24:53 - Loading Each
+2026-12-26 18:24:53 - Reordering!
+2026-12-26 18:24:53 - Loaded Each!
+2026-12-26 18:24:53 - Loaded!
+2026-12-26 18:24:53 - Auto loading complete!
+2026-12-26 18:24:53 - No of Panel: 2
+2026-12-26 18:26:13 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:26:13 - Loaded Limit: 2
+2026-12-26 18:26:19 - Hello
+2026-12-26 18:26:19 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:26:19 - Loaded Limit: 2
+2026-12-26 18:26:19 - EntryManager loaded all panel
+2026-12-26 18:26:19 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:26:19 - Loaded Limit: 2
+2026-12-26 18:26:19 - Entry Manager Object Created!
+2026-12-26 18:26:19 - Selected Panel: 
+2026-12-26 18:26:19 - Is Update Possible: True
+2026-12-26 18:26:19 - UI Manager Object Created!
+2026-12-26 18:26:19 - Auto Save Service Object Created!
+2026-12-26 18:26:19 - Search Service Object Created!
+2026-12-26 18:26:19 - keyboard Manager Object Created!
+2026-12-26 18:26:19 - Auto Loading in Progress!
+2026-12-26 18:26:19 - Loading!
+2026-12-26 18:26:19 - Loading Each
+2026-12-26 18:26:19 - Reordering!
+2026-12-26 18:26:19 - Loaded Each!
+2026-12-26 18:26:19 - Loaded!
+2026-12-26 18:26:19 - Auto loading complete!
+2026-12-26 18:26:19 - No of Panel: 2
+2026-12-26 18:29:16 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:29:17 - Loaded Limit: 2
+2026-12-26 18:29:23 - Hello
+2026-12-26 18:29:23 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:29:23 - Loaded Limit: 2
+2026-12-26 18:29:23 - EntryManager loaded all panel
+2026-12-26 18:29:23 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:29:23 - Loaded Limit: 2
+2026-12-26 18:29:23 - Entry Manager Object Created!
+2026-12-26 18:29:23 - Selected Panel: 
+2026-12-26 18:29:23 - Is Update Possible: True
+2026-12-26 18:29:23 - UI Manager Object Created!
+2026-12-26 18:29:23 - Auto Save Service Object Created!
+2026-12-26 18:29:23 - Search Service Object Created!
+2026-12-26 18:29:23 - keyboard Manager Object Created!
+2026-12-26 18:29:23 - Auto Loading in Progress!
+2026-12-26 18:29:23 - Loading!
+2026-12-26 18:29:23 - Loading Each
+2026-12-26 18:29:23 - Reordering!
+2026-12-26 18:29:23 - Loaded Each!
+2026-12-26 18:29:23 - Loaded!
+2026-12-26 18:29:23 - Auto loading complete!
+2026-12-26 18:29:23 - No of Panel: 3
+2026-12-26 18:29:25 - Handling Key Up!
+2026-12-26 18:29:25 - Var Selected: 
+2026-12-26 18:29:25 - Here1
+2026-12-26 18:29:25 - Here2
+2026-12-26 18:29:25 - Ctrl + N clicked!
+2026-12-26 18:29:25 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:25 - Update Selection in Progress!
+2026-12-26 18:29:25 - Updated Selection!
+2026-12-26 18:29:25 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:25 - Update Selection in Progress!
+2026-12-26 18:29:25 - Updated Selection!
+2026-12-26 18:29:26 - Handling Key Up!
+2026-12-26 18:29:26 - Var Selected: 
+2026-12-26 18:29:26 - Here1
+2026-12-26 18:29:26 - Here2
+2026-12-26 18:29:26 - Here3
+2026-12-26 18:29:26 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:26 - Update Selection in Progress!
+2026-12-26 18:29:26 - Updated Selection!
+2026-12-26 18:29:28 - Handling Key Up!
+2026-12-26 18:29:28 - Var Selected: 
+2026-12-26 18:29:28 - Here1
+2026-12-26 18:29:28 - Here2
+2026-12-26 18:29:28 - Here3
+2026-12-26 18:29:28 - Here4
+2026-12-26 18:29:28 - Here5
+2026-12-26 18:29:28 - Here6
+2026-12-26 18:29:28 - Here7
+2026-12-26 18:29:28 - Here8
+2026-12-26 18:29:28 - Down key pressed
+2026-12-26 18:29:28 - Current Index: -1
+2026-12-26 18:29:28 - Next Index: 0
+2026-12-26 18:29:28 - Set Selectd Panel came here!
+2026-12-26 18:29:28 - Current Panel: 0
+2026-12-26 18:29:28 - Update Selection in Progress!
+2026-12-26 18:29:28 - Updated Selection!
+2026-12-26 18:29:28 - Updated Panels
+2026-12-26 18:29:28 - -------------------------------------------------------------------
+2026-12-26 18:29:28 - Here9
+2026-12-26 18:29:28 - Here10
+2026-12-26 18:29:29 - Handling Key Up!
+2026-12-26 18:29:29 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:29 - Here1
+2026-12-26 18:29:29 - Here2
+2026-12-26 18:29:29 - Here3
+2026-12-26 18:29:29 - Here4
+2026-12-26 18:29:29 - Here5
+2026-12-26 18:29:29 - Here6
+2026-12-26 18:29:29 - Here7
+2026-12-26 18:29:29 - Here8
+2026-12-26 18:29:29 - Down key pressed
+2026-12-26 18:29:29 - Current Index: 0
+2026-12-26 18:29:29 - Next Index: 1
+2026-12-26 18:29:29 - Set Selectd Panel came here!
+2026-12-26 18:29:29 - Current Panel: 1
+2026-12-26 18:29:29 - Update Selection in Progress!
+2026-12-26 18:29:29 - Updated Selection!
+2026-12-26 18:29:29 - Updated Panels
+2026-12-26 18:29:29 - -------------------------------------------------------------------
+2026-12-26 18:29:29 - Here9
+2026-12-26 18:29:29 - Here10
+2026-12-26 18:29:29 - Handling Key Up!
+2026-12-26 18:29:29 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:29 - Here1
+2026-12-26 18:29:29 - Here2
+2026-12-26 18:29:29 - Here3
+2026-12-26 18:29:29 - Here4
+2026-12-26 18:29:29 - Here5
+2026-12-26 18:29:29 - Here6
+2026-12-26 18:29:29 - Here7
+2026-12-26 18:29:29 - Here8
+2026-12-26 18:29:29 - Down key pressed
+2026-12-26 18:29:29 - Current Index: 1
+2026-12-26 18:29:29 - Next Index: 2
+2026-12-26 18:29:29 - Set Selectd Panel came here!
+2026-12-26 18:29:29 - Current Panel: 2
+2026-12-26 18:29:29 - Update Selection in Progress!
+2026-12-26 18:29:29 - Updated Selection!
+2026-12-26 18:29:29 - Updated Panels
+2026-12-26 18:29:29 - -------------------------------------------------------------------
+2026-12-26 18:29:29 - Here9
+2026-12-26 18:29:29 - Here10
+2026-12-26 18:29:30 - Handling Key Up!
+2026-12-26 18:29:30 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:30 - Here1
+2026-12-26 18:29:30 - Here2
+2026-12-26 18:29:30 - Here3
+2026-12-26 18:29:30 - Here4
+2026-12-26 18:29:30 - Here5
+2026-12-26 18:29:30 - Here6
+2026-12-26 18:29:30 - Here7
+2026-12-26 18:29:30 - Here8
+2026-12-26 18:29:30 - Down Up pressed
+2026-12-26 18:29:30 - Current Index: 2
+2026-12-26 18:29:30 - Next Index: 1
+2026-12-26 18:29:30 - Set Selectd Panel came here!
+2026-12-26 18:29:30 - Current Panel: 1
+2026-12-26 18:29:30 - Update Selection in Progress!
+2026-12-26 18:29:30 - Updated Selection!
+2026-12-26 18:29:30 - Updated Panels
+2026-12-26 18:29:30 - -------------------------------------------------------------------
+2026-12-26 18:29:30 - Here9
+2026-12-26 18:29:30 - Here10
+2026-12-26 18:29:32 - Handling Key Up!
+2026-12-26 18:29:32 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:32 - Here1
+2026-12-26 18:29:32 - Here2
+2026-12-26 18:29:32 - Here3
+2026-12-26 18:29:32 - Here4
+2026-12-26 18:29:32 - Here5
+2026-12-26 18:29:32 - Here6
+2026-12-26 18:29:32 - Here7
+2026-12-26 18:29:32 - Here8
+2026-12-26 18:29:32 - Here9
+2026-12-26 18:29:32 - Here10
+2026-12-26 18:29:33 - Handling Key Up!
+2026-12-26 18:29:33 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:33 - Here1
+2026-12-26 18:29:33 - Clear All
+2026-12-26 18:29:33 - Here2
+2026-12-26 18:29:33 - Here3
+2026-12-26 18:29:33 - Here4
+2026-12-26 18:29:33 - Here5
+2026-12-26 18:29:33 - Here6
+2026-12-26 18:29:33 - Here7
+2026-12-26 18:29:33 - Here8
+2026-12-26 18:29:33 - Here9
+2026-12-26 18:29:33 - Here10
+2026-12-26 18:29:36 - Handling Key Up!
+2026-12-26 18:29:36 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:36 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:36 - Update Selection in Progress!
+2026-12-26 18:29:36 - Updated Selection!
+2026-12-26 18:29:36 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:36 - Update Selection in Progress!
+2026-12-26 18:29:36 - Updated Selection!
+2026-12-26 18:29:37 - Handling Key Up!
+2026-12-26 18:29:37 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:37 - Handling Key Up!
+2026-12-26 18:29:37 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:38 - Handling Key Up!
+2026-12-26 18:29:38 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:38 - Handling Key Up!
+2026-12-26 18:29:38 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:38 - Handling Key Up!
+2026-12-26 18:29:38 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:39 - Handling Key Up!
+2026-12-26 18:29:39 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:39 - Handling Key Up!
+2026-12-26 18:29:39 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:39 - Handling Key Up!
+2026-12-26 18:29:39 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:39 - Handling Key Up!
+2026-12-26 18:29:39 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:40 - Handling Key Up!
+2026-12-26 18:29:40 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:40 - Handling Key Up!
+2026-12-26 18:29:40 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:40 - Reordering!
+2026-12-26 18:29:40 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:40 - Update Selection in Progress!
+2026-12-26 18:29:40 - Updated Selection!
+2026-12-26 18:29:40 - Handling Key Up!
+2026-12-26 18:29:40 - Var Selected: 
+2026-12-26 18:29:40 - Here1
+2026-12-26 18:29:40 - Here2
+2026-12-26 18:29:40 - Here3
+2026-12-26 18:29:40 - Here4
+2026-12-26 18:29:40 - Here5
+2026-12-26 18:29:40 - Here6
+2026-12-26 18:29:40 - Here7
+2026-12-26 18:29:40 - Here8
+2026-12-26 18:29:40 - Here9
+2026-12-26 18:29:40 - Here10
+2026-12-26 18:29:42 - Handling Key Up!
+2026-12-26 18:29:42 - Var Selected: 
+2026-12-26 18:29:42 - Here1
+2026-12-26 18:29:42 - Here2
+2026-12-26 18:29:42 - Ctrl + N clicked!
+2026-12-26 18:29:42 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:42 - Update Selection in Progress!
+2026-12-26 18:29:42 - Updated Selection!
+2026-12-26 18:29:42 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:42 - Update Selection in Progress!
+2026-12-26 18:29:42 - Updated Selection!
+2026-12-26 18:29:44 - Handling Key Up!
+2026-12-26 18:29:44 - Var Selected: 
+2026-12-26 18:29:44 - Here1
+2026-12-26 18:29:44 - Here2
+2026-12-26 18:29:44 - Here3
+2026-12-26 18:29:44 - Here4
+2026-12-26 18:29:44 - Here5
+2026-12-26 18:29:44 - Here6
+2026-12-26 18:29:44 - Here7
+2026-12-26 18:29:44 - Here8
+2026-12-26 18:29:44 - Here9
+2026-12-26 18:29:44 - Here10
+2026-12-26 18:29:44 - Handling Key Up!
+2026-12-26 18:29:44 - Var Selected: 
+2026-12-26 18:29:44 - Here1
+2026-12-26 18:29:44 - Here2
+2026-12-26 18:29:44 - Here3
+2026-12-26 18:29:44 - Here4
+2026-12-26 18:29:44 - Here5
+2026-12-26 18:29:44 - Here6
+2026-12-26 18:29:44 - Here7
+2026-12-26 18:29:44 - Here8
+2026-12-26 18:29:44 - Here9
+2026-12-26 18:29:44 - Here10
+2026-12-26 18:29:44 - Handling Key Up!
+2026-12-26 18:29:44 - Var Selected: 
+2026-12-26 18:29:44 - Here1
+2026-12-26 18:29:44 - Here2
+2026-12-26 18:29:44 - Here3
+2026-12-26 18:29:44 - Here4
+2026-12-26 18:29:44 - Here5
+2026-12-26 18:29:44 - Here6
+2026-12-26 18:29:44 - Here7
+2026-12-26 18:29:44 - Here8
+2026-12-26 18:29:44 - Here9
+2026-12-26 18:29:44 - Here10
+2026-12-26 18:29:44 - Handling Key Up!
+2026-12-26 18:29:44 - Var Selected: 
+2026-12-26 18:29:44 - Here1
+2026-12-26 18:29:44 - Here2
+2026-12-26 18:29:44 - Here3
+2026-12-26 18:29:44 - Here4
+2026-12-26 18:29:44 - Here5
+2026-12-26 18:29:44 - Here6
+2026-12-26 18:29:44 - Here7
+2026-12-26 18:29:44 - Here8
+2026-12-26 18:29:44 - Here9
+2026-12-26 18:29:44 - Here10
+2026-12-26 18:29:44 - Handling Key Up!
+2026-12-26 18:29:44 - Var Selected: 
+2026-12-26 18:29:44 - Here1
+2026-12-26 18:29:44 - Here2
+2026-12-26 18:29:44 - Here3
+2026-12-26 18:29:44 - Here4
+2026-12-26 18:29:44 - Here5
+2026-12-26 18:29:44 - Here6
+2026-12-26 18:29:44 - Here7
+2026-12-26 18:29:44 - Here8
+2026-12-26 18:29:44 - Here9
+2026-12-26 18:29:44 - Here10
+2026-12-26 18:29:45 - Handling Key Up!
+2026-12-26 18:29:45 - Var Selected: 
+2026-12-26 18:29:45 - Here1
+2026-12-26 18:29:45 - Here2
+2026-12-26 18:29:45 - Here3
+2026-12-26 18:29:45 - Here4
+2026-12-26 18:29:45 - Here5
+2026-12-26 18:29:45 - Here6
+2026-12-26 18:29:45 - Here7
+2026-12-26 18:29:45 - Here8
+2026-12-26 18:29:45 - Here9
+2026-12-26 18:29:45 - Here10
+2026-12-26 18:29:46 - Handling Key Up!
+2026-12-26 18:29:46 - Var Selected: 
+2026-12-26 18:29:46 - Here1
+2026-12-26 18:29:46 - Here2
+2026-12-26 18:29:46 - Here3
+2026-12-26 18:29:46 - Here4
+2026-12-26 18:29:46 - Here5
+2026-12-26 18:29:46 - Here6
+2026-12-26 18:29:46 - Here7
+2026-12-26 18:29:46 - Here8
+2026-12-26 18:29:46 - Here9
+2026-12-26 18:29:46 - Here10
+2026-12-26 18:29:46 - Handling Key Up!
+2026-12-26 18:29:46 - Var Selected: 
+2026-12-26 18:29:46 - Here1
+2026-12-26 18:29:46 - Here2
+2026-12-26 18:29:46 - Here3
+2026-12-26 18:29:46 - Here4
+2026-12-26 18:29:46 - Here5
+2026-12-26 18:29:46 - Here6
+2026-12-26 18:29:46 - Here7
+2026-12-26 18:29:46 - Here8
+2026-12-26 18:29:46 - Here9
+2026-12-26 18:29:46 - Here10
+2026-12-26 18:29:46 - Handling Key Up!
+2026-12-26 18:29:46 - Var Selected: 
+2026-12-26 18:29:46 - Here1
+2026-12-26 18:29:46 - Here2
+2026-12-26 18:29:46 - Here3
+2026-12-26 18:29:46 - Here4
+2026-12-26 18:29:46 - Here5
+2026-12-26 18:29:46 - Here6
+2026-12-26 18:29:46 - Here7
+2026-12-26 18:29:46 - Here8
+2026-12-26 18:29:46 - Here9
+2026-12-26 18:29:46 - Here10
+2026-12-26 18:29:46 - Handling Key Up!
+2026-12-26 18:29:46 - Var Selected: 
+2026-12-26 18:29:46 - Here1
+2026-12-26 18:29:46 - Here2
+2026-12-26 18:29:46 - Here3
+2026-12-26 18:29:46 - Here4
+2026-12-26 18:29:46 - Here5
+2026-12-26 18:29:46 - Here6
+2026-12-26 18:29:46 - Here7
+2026-12-26 18:29:46 - Here8
+2026-12-26 18:29:46 - Here9
+2026-12-26 18:29:46 - Here10
+2026-12-26 18:29:47 - Handling Key Up!
+2026-12-26 18:29:47 - Var Selected: 
+2026-12-26 18:29:47 - Here1
+2026-12-26 18:29:47 - Here2
+2026-12-26 18:29:47 - Here3
+2026-12-26 18:29:47 - Here4
+2026-12-26 18:29:47 - Here5
+2026-12-26 18:29:47 - Here6
+2026-12-26 18:29:47 - Here7
+2026-12-26 18:29:47 - Here8
+2026-12-26 18:29:47 - Here9
+2026-12-26 18:29:47 - Here10
+2026-12-26 18:29:47 - Reordering!
+2026-12-26 18:29:47 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:47 - Update Selection in Progress!
+2026-12-26 18:29:47 - Updated Selection!
+2026-12-26 18:29:47 - Handling Key Up!
+2026-12-26 18:29:47 - Var Selected: 
+2026-12-26 18:29:47 - Here1
+2026-12-26 18:29:47 - Here2
+2026-12-26 18:29:47 - Here3
+2026-12-26 18:29:47 - Here4
+2026-12-26 18:29:47 - Here5
+2026-12-26 18:29:47 - Here6
+2026-12-26 18:29:47 - Here7
+2026-12-26 18:29:47 - Here8
+2026-12-26 18:29:47 - Here9
+2026-12-26 18:29:47 - Here10
+2026-12-26 18:29:49 - Handling Key Up!
+2026-12-26 18:29:49 - Var Selected: 
+2026-12-26 18:29:49 - Here1
+2026-12-26 18:29:49 - Here2
+2026-12-26 18:29:49 - Ctrl + N clicked!
+2026-12-26 18:29:49 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:49 - Update Selection in Progress!
+2026-12-26 18:29:49 - Updated Selection!
+2026-12-26 18:29:49 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:49 - Update Selection in Progress!
+2026-12-26 18:29:49 - Updated Selection!
+2026-12-26 18:29:50 - Handling Key Up!
+2026-12-26 18:29:50 - Var Selected: 
+2026-12-26 18:29:50 - Here1
+2026-12-26 18:29:50 - Here2
+2026-12-26 18:29:50 - Here3
+2026-12-26 18:29:50 - Here4
+2026-12-26 18:29:50 - Here5
+2026-12-26 18:29:50 - Here6
+2026-12-26 18:29:50 - Here7
+2026-12-26 18:29:50 - Here8
+2026-12-26 18:29:50 - Here9
+2026-12-26 18:29:50 - Here10
+2026-12-26 18:29:50 - Handling Key Up!
+2026-12-26 18:29:50 - Var Selected: 
+2026-12-26 18:29:50 - Here1
+2026-12-26 18:29:50 - Here2
+2026-12-26 18:29:50 - Here3
+2026-12-26 18:29:50 - Here4
+2026-12-26 18:29:50 - Here5
+2026-12-26 18:29:50 - Here6
+2026-12-26 18:29:50 - Here7
+2026-12-26 18:29:50 - Here8
+2026-12-26 18:29:50 - Here9
+2026-12-26 18:29:50 - Here10
+2026-12-26 18:29:50 - Handling Key Up!
+2026-12-26 18:29:50 - Var Selected: 
+2026-12-26 18:29:50 - Here1
+2026-12-26 18:29:50 - Here2
+2026-12-26 18:29:50 - Here3
+2026-12-26 18:29:50 - Here4
+2026-12-26 18:29:50 - Here5
+2026-12-26 18:29:50 - Here6
+2026-12-26 18:29:50 - Here7
+2026-12-26 18:29:50 - Here8
+2026-12-26 18:29:50 - Here9
+2026-12-26 18:29:50 - Here10
+2026-12-26 18:29:51 - Handling Key Up!
+2026-12-26 18:29:51 - Var Selected: 
+2026-12-26 18:29:51 - Here1
+2026-12-26 18:29:51 - Here2
+2026-12-26 18:29:51 - Here3
+2026-12-26 18:29:51 - Here4
+2026-12-26 18:29:51 - Here5
+2026-12-26 18:29:51 - Here6
+2026-12-26 18:29:51 - Here7
+2026-12-26 18:29:51 - Here8
+2026-12-26 18:29:51 - Here9
+2026-12-26 18:29:51 - Here10
+2026-12-26 18:29:51 - Handling Key Up!
+2026-12-26 18:29:51 - Var Selected: 
+2026-12-26 18:29:51 - Here1
+2026-12-26 18:29:51 - Here2
+2026-12-26 18:29:51 - Here3
+2026-12-26 18:29:51 - Here4
+2026-12-26 18:29:51 - Here5
+2026-12-26 18:29:51 - Here6
+2026-12-26 18:29:51 - Here7
+2026-12-26 18:29:51 - Here8
+2026-12-26 18:29:51 - Here9
+2026-12-26 18:29:51 - Here10
+2026-12-26 18:29:52 - Handling Key Up!
+2026-12-26 18:29:52 - Var Selected: 
+2026-12-26 18:29:52 - Here1
+2026-12-26 18:29:52 - Here2
+2026-12-26 18:29:52 - Here3
+2026-12-26 18:29:52 - Here4
+2026-12-26 18:29:52 - Here5
+2026-12-26 18:29:52 - Here6
+2026-12-26 18:29:52 - Here7
+2026-12-26 18:29:52 - Here8
+2026-12-26 18:29:52 - Here9
+2026-12-26 18:29:52 - Here10
+2026-12-26 18:29:52 - Handling Key Up!
+2026-12-26 18:29:52 - Var Selected: 
+2026-12-26 18:29:52 - Here1
+2026-12-26 18:29:52 - Here2
+2026-12-26 18:29:52 - Here3
+2026-12-26 18:29:52 - Here4
+2026-12-26 18:29:52 - Here5
+2026-12-26 18:29:52 - Here6
+2026-12-26 18:29:52 - Here7
+2026-12-26 18:29:52 - Here8
+2026-12-26 18:29:52 - Here9
+2026-12-26 18:29:52 - Here10
+2026-12-26 18:29:52 - Handling Key Up!
+2026-12-26 18:29:52 - Var Selected: 
+2026-12-26 18:29:52 - Here1
+2026-12-26 18:29:52 - Here2
+2026-12-26 18:29:52 - Here3
+2026-12-26 18:29:52 - Here4
+2026-12-26 18:29:52 - Here5
+2026-12-26 18:29:52 - Here6
+2026-12-26 18:29:52 - Here7
+2026-12-26 18:29:52 - Here8
+2026-12-26 18:29:52 - Here9
+2026-12-26 18:29:52 - Here10
+2026-12-26 18:29:52 - Handling Key Up!
+2026-12-26 18:29:52 - Var Selected: 
+2026-12-26 18:29:52 - Here1
+2026-12-26 18:29:52 - Here2
+2026-12-26 18:29:52 - Here3
+2026-12-26 18:29:52 - Here4
+2026-12-26 18:29:52 - Here5
+2026-12-26 18:29:52 - Here6
+2026-12-26 18:29:52 - Here7
+2026-12-26 18:29:52 - Here8
+2026-12-26 18:29:52 - Here9
+2026-12-26 18:29:52 - Here10
+2026-12-26 18:29:53 - Handling Key Up!
+2026-12-26 18:29:53 - Var Selected: 
+2026-12-26 18:29:53 - Here1
+2026-12-26 18:29:53 - Here2
+2026-12-26 18:29:53 - Here3
+2026-12-26 18:29:53 - Here4
+2026-12-26 18:29:53 - Here5
+2026-12-26 18:29:53 - Here6
+2026-12-26 18:29:53 - Here7
+2026-12-26 18:29:53 - Here8
+2026-12-26 18:29:53 - Here9
+2026-12-26 18:29:53 - Here10
+2026-12-26 18:29:53 - Handling Key Up!
+2026-12-26 18:29:53 - Var Selected: 
+2026-12-26 18:29:53 - Here1
+2026-12-26 18:29:53 - Here2
+2026-12-26 18:29:53 - Here3
+2026-12-26 18:29:53 - Here4
+2026-12-26 18:29:53 - Here5
+2026-12-26 18:29:53 - Here6
+2026-12-26 18:29:53 - Here7
+2026-12-26 18:29:53 - Here8
+2026-12-26 18:29:53 - Here9
+2026-12-26 18:29:53 - Here10
+2026-12-26 18:29:53 - Handling Key Up!
+2026-12-26 18:29:53 - Var Selected: 
+2026-12-26 18:29:53 - Here1
+2026-12-26 18:29:53 - Here2
+2026-12-26 18:29:53 - Here3
+2026-12-26 18:29:53 - Here4
+2026-12-26 18:29:53 - Here5
+2026-12-26 18:29:53 - Here6
+2026-12-26 18:29:53 - Here7
+2026-12-26 18:29:53 - Here8
+2026-12-26 18:29:53 - Here9
+2026-12-26 18:29:53 - Here10
+2026-12-26 18:29:54 - Handling Key Up!
+2026-12-26 18:29:54 - Var Selected: 
+2026-12-26 18:29:54 - Here1
+2026-12-26 18:29:54 - Here2
+2026-12-26 18:29:54 - Here3
+2026-12-26 18:29:54 - Here4
+2026-12-26 18:29:54 - Here5
+2026-12-26 18:29:54 - Here6
+2026-12-26 18:29:54 - Here7
+2026-12-26 18:29:54 - Here8
+2026-12-26 18:29:54 - Here9
+2026-12-26 18:29:54 - Here10
+2026-12-26 18:29:54 - Handling Key Up!
+2026-12-26 18:29:54 - Var Selected: 
+2026-12-26 18:29:54 - Here1
+2026-12-26 18:29:54 - Here2
+2026-12-26 18:29:54 - Here3
+2026-12-26 18:29:54 - Here4
+2026-12-26 18:29:54 - Here5
+2026-12-26 18:29:54 - Here6
+2026-12-26 18:29:54 - Here7
+2026-12-26 18:29:54 - Here8
+2026-12-26 18:29:54 - Here9
+2026-12-26 18:29:54 - Here10
+2026-12-26 18:29:55 - Handling Key Up!
+2026-12-26 18:29:55 - Var Selected: 
+2026-12-26 18:29:55 - Here1
+2026-12-26 18:29:55 - Here2
+2026-12-26 18:29:55 - Here3
+2026-12-26 18:29:55 - Here4
+2026-12-26 18:29:55 - Here5
+2026-12-26 18:29:55 - Here6
+2026-12-26 18:29:55 - Here7
+2026-12-26 18:29:55 - Here8
+2026-12-26 18:29:55 - Here9
+2026-12-26 18:29:55 - Here10
+2026-12-26 18:29:56 - Handling Key Up!
+2026-12-26 18:29:56 - Var Selected: 
+2026-12-26 18:29:56 - Here1
+2026-12-26 18:29:56 - Here2
+2026-12-26 18:29:56 - Here3
+2026-12-26 18:29:56 - Here4
+2026-12-26 18:29:56 - Here5
+2026-12-26 18:29:56 - Here6
+2026-12-26 18:29:56 - Here7
+2026-12-26 18:29:56 - Here8
+2026-12-26 18:29:56 - Here9
+2026-12-26 18:29:56 - Here10
+2026-12-26 18:29:57 - Reordering!
+2026-12-26 18:29:57 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:29:57 - Update Selection in Progress!
+2026-12-26 18:29:57 - Updated Selection!
+2026-12-26 18:29:57 - Handling Key Up!
+2026-12-26 18:29:57 - Var Selected: 
+2026-12-26 18:29:57 - Here1
+2026-12-26 18:29:57 - Here2
+2026-12-26 18:29:57 - Here3
+2026-12-26 18:29:57 - Here4
+2026-12-26 18:29:57 - Here5
+2026-12-26 18:29:57 - Here6
+2026-12-26 18:29:57 - Here7
+2026-12-26 18:29:57 - Here8
+2026-12-26 18:29:57 - Here9
+2026-12-26 18:29:57 - Here10
+2026-12-26 18:29:59 - Handling Key Up!
+2026-12-26 18:29:59 - Var Selected: 
+2026-12-26 18:29:59 - Here1
+2026-12-26 18:29:59 - Here2
+2026-12-26 18:29:59 - Here3
+2026-12-26 18:29:59 - Here4
+2026-12-26 18:29:59 - Here5
+2026-12-26 18:29:59 - Here6
+2026-12-26 18:29:59 - Here7
+2026-12-26 18:29:59 - Here8
+2026-12-26 18:29:59 - Down key pressed
+2026-12-26 18:29:59 - Current Index: -1
+2026-12-26 18:29:59 - Next Index: 0
+2026-12-26 18:29:59 - Set Selectd Panel came here!
+2026-12-26 18:29:59 - Current Panel: 0
+2026-12-26 18:29:59 - Update Selection in Progress!
+2026-12-26 18:29:59 - Updated Selection!
+2026-12-26 18:29:59 - Updated Panels
+2026-12-26 18:29:59 - -------------------------------------------------------------------
+2026-12-26 18:29:59 - Here9
+2026-12-26 18:29:59 - Here10
+2026-12-26 18:29:59 - Handling Key Up!
+2026-12-26 18:29:59 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:59 - Here1
+2026-12-26 18:29:59 - Here2
+2026-12-26 18:29:59 - Here3
+2026-12-26 18:29:59 - Here4
+2026-12-26 18:29:59 - Here5
+2026-12-26 18:29:59 - Here6
+2026-12-26 18:29:59 - Here7
+2026-12-26 18:29:59 - Here8
+2026-12-26 18:29:59 - Down key pressed
+2026-12-26 18:29:59 - Current Index: 0
+2026-12-26 18:29:59 - Next Index: 1
+2026-12-26 18:29:59 - Set Selectd Panel came here!
+2026-12-26 18:29:59 - Current Panel: 1
+2026-12-26 18:29:59 - Update Selection in Progress!
+2026-12-26 18:29:59 - Updated Selection!
+2026-12-26 18:29:59 - Updated Panels
+2026-12-26 18:29:59 - -------------------------------------------------------------------
+2026-12-26 18:29:59 - Here9
+2026-12-26 18:29:59 - Here10
+2026-12-26 18:29:59 - Handling Key Up!
+2026-12-26 18:29:59 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:29:59 - Here1
+2026-12-26 18:29:59 - Here2
+2026-12-26 18:29:59 - Here3
+2026-12-26 18:29:59 - Here4
+2026-12-26 18:29:59 - Here5
+2026-12-26 18:29:59 - Here6
+2026-12-26 18:29:59 - Here7
+2026-12-26 18:29:59 - Here8
+2026-12-26 18:29:59 - Down key pressed
+2026-12-26 18:29:59 - Current Index: 1
+2026-12-26 18:29:59 - Next Index: 2
+2026-12-26 18:29:59 - Set Selectd Panel came here!
+2026-12-26 18:29:59 - Current Panel: 2
+2026-12-26 18:29:59 - Update Selection in Progress!
+2026-12-26 18:29:59 - Updated Selection!
+2026-12-26 18:29:59 - Updated Panels
+2026-12-26 18:29:59 - -------------------------------------------------------------------
+2026-12-26 18:29:59 - Here9
+2026-12-26 18:29:59 - Here10
+2026-12-26 18:30:00 - Handling Key Up!
+2026-12-26 18:30:00 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:00 - Here1
+2026-12-26 18:30:00 - Here2
+2026-12-26 18:30:00 - Here3
+2026-12-26 18:30:00 - Here4
+2026-12-26 18:30:00 - Here5
+2026-12-26 18:30:00 - Here6
+2026-12-26 18:30:00 - Here7
+2026-12-26 18:30:00 - Here8
+2026-12-26 18:30:00 - Down key pressed
+2026-12-26 18:30:00 - Current Index: 2
+2026-12-26 18:30:00 - Next Index: 2
+2026-12-26 18:30:00 - Here9
+2026-12-26 18:30:00 - Here10
+2026-12-26 18:30:02 - Handling Key Up!
+2026-12-26 18:30:02 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:02 - Here1
+2026-12-26 18:30:02 - Here2
+2026-12-26 18:30:02 - Here3
+2026-12-26 18:30:02 - Here4
+2026-12-26 18:30:02 - Here5
+2026-12-26 18:30:02 - Here6
+2026-12-26 18:30:02 - Here7
+2026-12-26 18:30:02 - Here8
+2026-12-26 18:30:02 - Here9
+2026-12-26 18:30:02 - Here10
+2026-12-26 18:30:03 - Handling Key Up!
+2026-12-26 18:30:03 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:03 - Here1
+2026-12-26 18:30:03 - Here2
+2026-12-26 18:30:03 - Here3
+2026-12-26 18:30:03 - Here4
+2026-12-26 18:30:03 - Here5
+2026-12-26 18:30:03 - Here6
+2026-12-26 18:30:03 - Here7
+2026-12-26 18:30:03 - Here8
+2026-12-26 18:30:03 - Here9
+2026-12-26 18:30:03 - Here10
+2026-12-26 18:30:52 - Handling Key Up!
+2026-12-26 18:30:52 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:52 - Here1
+2026-12-26 18:30:52 - Here2
+2026-12-26 18:30:52 - Here3
+2026-12-26 18:30:52 - Here4
+2026-12-26 18:30:52 - Here5
+2026-12-26 18:30:52 - Here6
+2026-12-26 18:30:52 - Here7
+2026-12-26 18:30:52 - Here8
+2026-12-26 18:30:52 - Down Up pressed
+2026-12-26 18:30:52 - Current Index: 2
+2026-12-26 18:30:52 - Next Index: 1
+2026-12-26 18:30:52 - Set Selectd Panel came here!
+2026-12-26 18:30:52 - Current Panel: 1
+2026-12-26 18:30:52 - Update Selection in Progress!
+2026-12-26 18:30:52 - Updated Selection!
+2026-12-26 18:30:52 - Updated Panels
+2026-12-26 18:30:52 - -------------------------------------------------------------------
+2026-12-26 18:30:52 - Here9
+2026-12-26 18:30:52 - Here10
+2026-12-26 18:30:52 - Handling Key Up!
+2026-12-26 18:30:52 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:52 - Here1
+2026-12-26 18:30:52 - Here2
+2026-12-26 18:30:52 - Here3
+2026-12-26 18:30:52 - Here4
+2026-12-26 18:30:52 - Here5
+2026-12-26 18:30:52 - Here6
+2026-12-26 18:30:52 - Here7
+2026-12-26 18:30:52 - Here8
+2026-12-26 18:30:52 - Down Up pressed
+2026-12-26 18:30:52 - Current Index: 1
+2026-12-26 18:30:52 - Next Index: 0
+2026-12-26 18:30:52 - Set Selectd Panel came here!
+2026-12-26 18:30:52 - Current Panel: 0
+2026-12-26 18:30:52 - Update Selection in Progress!
+2026-12-26 18:30:52 - Updated Selection!
+2026-12-26 18:30:52 - Updated Panels
+2026-12-26 18:30:52 - -------------------------------------------------------------------
+2026-12-26 18:30:52 - Here9
+2026-12-26 18:30:52 - Here10
+2026-12-26 18:30:53 - Handling Key Up!
+2026-12-26 18:30:53 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:53 - Here1
+2026-12-26 18:30:53 - Here2
+2026-12-26 18:30:53 - Here3
+2026-12-26 18:30:53 - Here4
+2026-12-26 18:30:53 - Here5
+2026-12-26 18:30:53 - Here6
+2026-12-26 18:30:53 - Here7
+2026-12-26 18:30:53 - Here8
+2026-12-26 18:30:53 - Down key pressed
+2026-12-26 18:30:53 - Current Index: 0
+2026-12-26 18:30:53 - Next Index: 1
+2026-12-26 18:30:53 - Set Selectd Panel came here!
+2026-12-26 18:30:53 - Current Panel: 1
+2026-12-26 18:30:53 - Update Selection in Progress!
+2026-12-26 18:30:53 - Updated Selection!
+2026-12-26 18:30:53 - Updated Panels
+2026-12-26 18:30:53 - -------------------------------------------------------------------
+2026-12-26 18:30:53 - Here9
+2026-12-26 18:30:53 - Here10
+2026-12-26 18:30:55 - Handling Key Up!
+2026-12-26 18:30:55 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:55 - Here1
+2026-12-26 18:30:55 - Here2
+2026-12-26 18:30:55 - Here3
+2026-12-26 18:30:55 - Here4
+2026-12-26 18:30:55 - Here5
+2026-12-26 18:30:55 - Here6
+2026-12-26 18:30:55 - Here7
+2026-12-26 18:30:55 - Here8
+2026-12-26 18:30:55 - Down key pressed
+2026-12-26 18:30:55 - Current Index: 1
+2026-12-26 18:30:55 - Next Index: 2
+2026-12-26 18:30:55 - Set Selectd Panel came here!
+2026-12-26 18:30:55 - Current Panel: 2
+2026-12-26 18:30:55 - Update Selection in Progress!
+2026-12-26 18:30:55 - Updated Selection!
+2026-12-26 18:30:55 - Updated Panels
+2026-12-26 18:30:55 - -------------------------------------------------------------------
+2026-12-26 18:30:55 - Here9
+2026-12-26 18:30:55 - Here10
+2026-12-26 18:30:58 - Handling Key Up!
+2026-12-26 18:30:58 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:30:58 - Here1
+2026-12-26 18:30:58 - Here2
+2026-12-26 18:30:58 - Here3
+2026-12-26 18:30:58 - Here4
+2026-12-26 18:30:58 - Here5
+2026-12-26 18:30:58 - Reordering!
+2026-12-26 18:31:02 - Handling Key Up!
+2026-12-26 18:31:02 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:02 - Here1
+2026-12-26 18:31:02 - Here2
+2026-12-26 18:31:02 - Here3
+2026-12-26 18:31:02 - Here4
+2026-12-26 18:31:02 - Here5
+2026-12-26 18:31:02 - Here6
+2026-12-26 18:31:03 - Handling Key Up!
+2026-12-26 18:31:03 - Var Selected: 
+2026-12-26 18:31:03 - Here1
+2026-12-26 18:31:03 - Here2
+2026-12-26 18:31:03 - Here3
+2026-12-26 18:31:03 - Here4
+2026-12-26 18:31:03 - Here5
+2026-12-26 18:31:03 - Here6
+2026-12-26 18:31:03 - Here7
+2026-12-26 18:31:03 - Here8
+2026-12-26 18:31:03 - Down key pressed
+2026-12-26 18:31:03 - Current Index: -1
+2026-12-26 18:31:03 - Next Index: 0
+2026-12-26 18:31:03 - Set Selectd Panel came here!
+2026-12-26 18:31:03 - Current Panel: 0
+2026-12-26 18:31:03 - Update Selection in Progress!
+2026-12-26 18:31:03 - Updated Selection!
+2026-12-26 18:31:03 - Updated Panels
+2026-12-26 18:31:03 - -------------------------------------------------------------------
+2026-12-26 18:31:03 - Here9
+2026-12-26 18:31:03 - Here10
+2026-12-26 18:31:05 - Handling Key Up!
+2026-12-26 18:31:05 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:05 - Here1
+2026-12-26 18:31:05 - Here2
+2026-12-26 18:31:05 - Ctrl + N clicked!
+2026-12-26 18:31:05 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:05 - Update Selection in Progress!
+2026-12-26 18:31:05 - Updated Selection!
+2026-12-26 18:31:05 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:05 - Update Selection in Progress!
+2026-12-26 18:31:05 - Updated Selection!
+2026-12-26 18:31:08 - Handling Key Up!
+2026-12-26 18:31:08 - Var Selected: 
+2026-12-26 18:31:08 - Here1
+2026-12-26 18:31:08 - Here2
+2026-12-26 18:31:08 - Here3
+2026-12-26 18:31:08 - Here4
+2026-12-26 18:31:08 - Here5
+2026-12-26 18:31:08 - Here6
+2026-12-26 18:31:08 - Here7
+2026-12-26 18:31:08 - Here8
+2026-12-26 18:31:08 - Here9
+2026-12-26 18:31:08 - Here10
+2026-12-26 18:31:08 - Handling Key Up!
+2026-12-26 18:31:08 - Var Selected: 
+2026-12-26 18:31:08 - Here1
+2026-12-26 18:31:08 - Here2
+2026-12-26 18:31:08 - Here3
+2026-12-26 18:31:08 - Here4
+2026-12-26 18:31:08 - Here5
+2026-12-26 18:31:08 - Here6
+2026-12-26 18:31:08 - Here7
+2026-12-26 18:31:08 - Here8
+2026-12-26 18:31:08 - Here9
+2026-12-26 18:31:08 - Here10
+2026-12-26 18:31:09 - Handling Key Up!
+2026-12-26 18:31:09 - Var Selected: 
+2026-12-26 18:31:09 - Here1
+2026-12-26 18:31:09 - Here2
+2026-12-26 18:31:09 - Here3
+2026-12-26 18:31:09 - Here4
+2026-12-26 18:31:09 - Here5
+2026-12-26 18:31:09 - Here6
+2026-12-26 18:31:09 - Here7
+2026-12-26 18:31:09 - Here8
+2026-12-26 18:31:09 - Here9
+2026-12-26 18:31:09 - Here10
+2026-12-26 18:31:10 - Handling Key Up!
+2026-12-26 18:31:10 - Var Selected: 
+2026-12-26 18:31:10 - Here1
+2026-12-26 18:31:10 - Here2
+2026-12-26 18:31:10 - Here3
+2026-12-26 18:31:10 - Here4
+2026-12-26 18:31:10 - Here5
+2026-12-26 18:31:10 - Here6
+2026-12-26 18:31:10 - Here7
+2026-12-26 18:31:10 - Here8
+2026-12-26 18:31:10 - Here9
+2026-12-26 18:31:10 - Here10
+2026-12-26 18:31:10 - Handling Key Up!
+2026-12-26 18:31:10 - Var Selected: 
+2026-12-26 18:31:10 - Here1
+2026-12-26 18:31:10 - Here2
+2026-12-26 18:31:10 - Here3
+2026-12-26 18:31:10 - Here4
+2026-12-26 18:31:10 - Here5
+2026-12-26 18:31:10 - Here6
+2026-12-26 18:31:10 - Here7
+2026-12-26 18:31:10 - Here8
+2026-12-26 18:31:10 - Here9
+2026-12-26 18:31:10 - Here10
+2026-12-26 18:31:10 - Handling Key Up!
+2026-12-26 18:31:10 - Var Selected: 
+2026-12-26 18:31:10 - Here1
+2026-12-26 18:31:10 - Here2
+2026-12-26 18:31:10 - Here3
+2026-12-26 18:31:10 - Here4
+2026-12-26 18:31:10 - Here5
+2026-12-26 18:31:10 - Here6
+2026-12-26 18:31:10 - Here7
+2026-12-26 18:31:10 - Here8
+2026-12-26 18:31:10 - Here9
+2026-12-26 18:31:10 - Here10
+2026-12-26 18:31:10 - Handling Key Up!
+2026-12-26 18:31:10 - Var Selected: 
+2026-12-26 18:31:10 - Here1
+2026-12-26 18:31:10 - Here2
+2026-12-26 18:31:10 - Here3
+2026-12-26 18:31:10 - Here4
+2026-12-26 18:31:10 - Here5
+2026-12-26 18:31:10 - Here6
+2026-12-26 18:31:10 - Here7
+2026-12-26 18:31:10 - Here8
+2026-12-26 18:31:10 - Here9
+2026-12-26 18:31:10 - Here10
+2026-12-26 18:31:10 - Handling Key Up!
+2026-12-26 18:31:10 - Var Selected: 
+2026-12-26 18:31:10 - Here1
+2026-12-26 18:31:10 - Here2
+2026-12-26 18:31:10 - Here3
+2026-12-26 18:31:10 - Here4
+2026-12-26 18:31:10 - Here5
+2026-12-26 18:31:10 - Here6
+2026-12-26 18:31:10 - Here7
+2026-12-26 18:31:10 - Here8
+2026-12-26 18:31:10 - Here9
+2026-12-26 18:31:10 - Here10
+2026-12-26 18:31:11 - Handling Key Up!
+2026-12-26 18:31:11 - Var Selected: 
+2026-12-26 18:31:11 - Here1
+2026-12-26 18:31:11 - Here2
+2026-12-26 18:31:11 - Here3
+2026-12-26 18:31:11 - Here4
+2026-12-26 18:31:11 - Here5
+2026-12-26 18:31:11 - Here6
+2026-12-26 18:31:11 - Here7
+2026-12-26 18:31:11 - Here8
+2026-12-26 18:31:11 - Here9
+2026-12-26 18:31:11 - Here10
+2026-12-26 18:31:13 - Handling Key Up!
+2026-12-26 18:31:13 - Var Selected: 
+2026-12-26 18:31:13 - Here1
+2026-12-26 18:31:13 - Here2
+2026-12-26 18:31:13 - Here3
+2026-12-26 18:31:13 - Here4
+2026-12-26 18:31:13 - Here5
+2026-12-26 18:31:13 - Here6
+2026-12-26 18:31:13 - Here7
+2026-12-26 18:31:13 - Here8
+2026-12-26 18:31:13 - Here9
+2026-12-26 18:31:13 - Here10
+2026-12-26 18:31:13 - Reordering!
+2026-12-26 18:31:13 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:13 - Update Selection in Progress!
+2026-12-26 18:31:13 - Updated Selection!
+2026-12-26 18:31:13 - Handling Key Up!
+2026-12-26 18:31:13 - Var Selected: 
+2026-12-26 18:31:13 - Here1
+2026-12-26 18:31:13 - Here2
+2026-12-26 18:31:13 - Here3
+2026-12-26 18:31:13 - Here4
+2026-12-26 18:31:13 - Here5
+2026-12-26 18:31:13 - Here6
+2026-12-26 18:31:13 - Here7
+2026-12-26 18:31:13 - Here8
+2026-12-26 18:31:13 - Here9
+2026-12-26 18:31:13 - Here10
+2026-12-26 18:31:17 - Handling Key Up!
+2026-12-26 18:31:17 - Var Selected: 
+2026-12-26 18:31:17 - Here1
+2026-12-26 18:31:17 - Here2
+2026-12-26 18:31:17 - Ctrl + N clicked!
+2026-12-26 18:31:17 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:17 - Update Selection in Progress!
+2026-12-26 18:31:17 - Updated Selection!
+2026-12-26 18:31:17 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:17 - Update Selection in Progress!
+2026-12-26 18:31:17 - Updated Selection!
+2026-12-26 18:31:18 - Handling Key Up!
+2026-12-26 18:31:18 - Var Selected: 
+2026-12-26 18:31:18 - Here1
+2026-12-26 18:31:18 - Here2
+2026-12-26 18:31:18 - Here3
+2026-12-26 18:31:18 - Here4
+2026-12-26 18:31:18 - Here5
+2026-12-26 18:31:18 - Here6
+2026-12-26 18:31:18 - Here7
+2026-12-26 18:31:18 - Here8
+2026-12-26 18:31:18 - Here9
+2026-12-26 18:31:18 - Here10
+2026-12-26 18:31:18 - Handling Key Up!
+2026-12-26 18:31:18 - Var Selected: 
+2026-12-26 18:31:18 - Here1
+2026-12-26 18:31:18 - Here2
+2026-12-26 18:31:18 - Here3
+2026-12-26 18:31:18 - Here4
+2026-12-26 18:31:18 - Here5
+2026-12-26 18:31:18 - Here6
+2026-12-26 18:31:18 - Here7
+2026-12-26 18:31:18 - Here8
+2026-12-26 18:31:18 - Here9
+2026-12-26 18:31:18 - Here10
+2026-12-26 18:31:18 - Handling Key Up!
+2026-12-26 18:31:18 - Var Selected: 
+2026-12-26 18:31:18 - Here1
+2026-12-26 18:31:18 - Here2
+2026-12-26 18:31:18 - Here3
+2026-12-26 18:31:18 - Here4
+2026-12-26 18:31:18 - Here5
+2026-12-26 18:31:18 - Here6
+2026-12-26 18:31:18 - Here7
+2026-12-26 18:31:18 - Here8
+2026-12-26 18:31:18 - Here9
+2026-12-26 18:31:18 - Here10
+2026-12-26 18:31:19 - Handling Key Up!
+2026-12-26 18:31:19 - Var Selected: 
+2026-12-26 18:31:19 - Here1
+2026-12-26 18:31:19 - Here2
+2026-12-26 18:31:19 - Here3
+2026-12-26 18:31:19 - Here4
+2026-12-26 18:31:19 - Here5
+2026-12-26 18:31:19 - Here6
+2026-12-26 18:31:19 - Here7
+2026-12-26 18:31:19 - Here8
+2026-12-26 18:31:19 - Here9
+2026-12-26 18:31:19 - Here10
+2026-12-26 18:31:19 - Handling Key Up!
+2026-12-26 18:31:19 - Var Selected: 
+2026-12-26 18:31:19 - Here1
+2026-12-26 18:31:19 - Here2
+2026-12-26 18:31:19 - Here3
+2026-12-26 18:31:19 - Here4
+2026-12-26 18:31:19 - Here5
+2026-12-26 18:31:19 - Here6
+2026-12-26 18:31:19 - Here7
+2026-12-26 18:31:19 - Here8
+2026-12-26 18:31:19 - Here9
+2026-12-26 18:31:19 - Here10
+2026-12-26 18:31:20 - Handling Key Up!
+2026-12-26 18:31:20 - Var Selected: 
+2026-12-26 18:31:20 - Here1
+2026-12-26 18:31:20 - Here2
+2026-12-26 18:31:20 - Here3
+2026-12-26 18:31:20 - Here4
+2026-12-26 18:31:20 - Here5
+2026-12-26 18:31:20 - Here6
+2026-12-26 18:31:20 - Here7
+2026-12-26 18:31:20 - Here8
+2026-12-26 18:31:20 - Here9
+2026-12-26 18:31:20 - Here10
+2026-12-26 18:31:20 - Handling Key Up!
+2026-12-26 18:31:20 - Var Selected: 
+2026-12-26 18:31:20 - Here1
+2026-12-26 18:31:20 - Here2
+2026-12-26 18:31:20 - Here3
+2026-12-26 18:31:20 - Here4
+2026-12-26 18:31:20 - Here5
+2026-12-26 18:31:20 - Here6
+2026-12-26 18:31:20 - Here7
+2026-12-26 18:31:20 - Here8
+2026-12-26 18:31:20 - Here9
+2026-12-26 18:31:20 - Here10
+2026-12-26 18:31:21 - Handling Key Up!
+2026-12-26 18:31:21 - Var Selected: 
+2026-12-26 18:31:21 - Here1
+2026-12-26 18:31:21 - Here2
+2026-12-26 18:31:21 - Here3
+2026-12-26 18:31:21 - Here4
+2026-12-26 18:31:21 - Here5
+2026-12-26 18:31:21 - Here6
+2026-12-26 18:31:21 - Here7
+2026-12-26 18:31:21 - Here8
+2026-12-26 18:31:21 - Here9
+2026-12-26 18:31:21 - Here10
+2026-12-26 18:31:21 - Handling Key Up!
+2026-12-26 18:31:21 - Var Selected: 
+2026-12-26 18:31:21 - Here1
+2026-12-26 18:31:21 - Here2
+2026-12-26 18:31:21 - Here3
+2026-12-26 18:31:21 - Here4
+2026-12-26 18:31:21 - Here5
+2026-12-26 18:31:21 - Here6
+2026-12-26 18:31:21 - Here7
+2026-12-26 18:31:21 - Here8
+2026-12-26 18:31:21 - Here9
+2026-12-26 18:31:21 - Here10
+2026-12-26 18:31:21 - Handling Key Up!
+2026-12-26 18:31:21 - Var Selected: 
+2026-12-26 18:31:21 - Here1
+2026-12-26 18:31:21 - Here2
+2026-12-26 18:31:21 - Here3
+2026-12-26 18:31:21 - Here4
+2026-12-26 18:31:21 - Here5
+2026-12-26 18:31:21 - Here6
+2026-12-26 18:31:21 - Here7
+2026-12-26 18:31:21 - Here8
+2026-12-26 18:31:21 - Here9
+2026-12-26 18:31:21 - Here10
+2026-12-26 18:31:21 - Handling Key Up!
+2026-12-26 18:31:21 - Var Selected: 
+2026-12-26 18:31:21 - Here1
+2026-12-26 18:31:21 - Here2
+2026-12-26 18:31:21 - Here3
+2026-12-26 18:31:21 - Here4
+2026-12-26 18:31:21 - Here5
+2026-12-26 18:31:21 - Here6
+2026-12-26 18:31:21 - Here7
+2026-12-26 18:31:21 - Here8
+2026-12-26 18:31:21 - Here9
+2026-12-26 18:31:21 - Here10
+2026-12-26 18:31:21 - Handling Key Up!
+2026-12-26 18:31:21 - Var Selected: 
+2026-12-26 18:31:21 - Here1
+2026-12-26 18:31:21 - Here2
+2026-12-26 18:31:21 - Here3
+2026-12-26 18:31:21 - Here4
+2026-12-26 18:31:21 - Here5
+2026-12-26 18:31:21 - Here6
+2026-12-26 18:31:21 - Here7
+2026-12-26 18:31:21 - Here8
+2026-12-26 18:31:21 - Here9
+2026-12-26 18:31:21 - Here10
+2026-12-26 18:31:22 - Handling Key Up!
+2026-12-26 18:31:22 - Var Selected: 
+2026-12-26 18:31:22 - Here1
+2026-12-26 18:31:22 - Here2
+2026-12-26 18:31:22 - Here3
+2026-12-26 18:31:22 - Here4
+2026-12-26 18:31:22 - Here5
+2026-12-26 18:31:22 - Here6
+2026-12-26 18:31:22 - Here7
+2026-12-26 18:31:22 - Here8
+2026-12-26 18:31:22 - Here9
+2026-12-26 18:31:22 - Here10
+2026-12-26 18:31:23 - Handling Key Up!
+2026-12-26 18:31:23 - Var Selected: 
+2026-12-26 18:31:23 - Here1
+2026-12-26 18:31:23 - Here2
+2026-12-26 18:31:23 - Here3
+2026-12-26 18:31:23 - Here4
+2026-12-26 18:31:23 - Here5
+2026-12-26 18:31:23 - Here6
+2026-12-26 18:31:23 - Here7
+2026-12-26 18:31:23 - Here8
+2026-12-26 18:31:23 - Here9
+2026-12-26 18:31:23 - Here10
+2026-12-26 18:31:24 - Handling Key Up!
+2026-12-26 18:31:24 - Var Selected: 
+2026-12-26 18:31:24 - Here1
+2026-12-26 18:31:24 - Here2
+2026-12-26 18:31:24 - Here3
+2026-12-26 18:31:24 - Here4
+2026-12-26 18:31:24 - Here5
+2026-12-26 18:31:24 - Here6
+2026-12-26 18:31:24 - Here7
+2026-12-26 18:31:24 - Here8
+2026-12-26 18:31:24 - Here9
+2026-12-26 18:31:24 - Here10
+2026-12-26 18:31:24 - Handling Key Up!
+2026-12-26 18:31:24 - Var Selected: 
+2026-12-26 18:31:24 - Here1
+2026-12-26 18:31:24 - Here2
+2026-12-26 18:31:24 - Here3
+2026-12-26 18:31:24 - Here4
+2026-12-26 18:31:24 - Here5
+2026-12-26 18:31:24 - Here6
+2026-12-26 18:31:24 - Here7
+2026-12-26 18:31:24 - Here8
+2026-12-26 18:31:24 - Here9
+2026-12-26 18:31:24 - Here10
+2026-12-26 18:31:25 - Handling Key Up!
+2026-12-26 18:31:25 - Var Selected: 
+2026-12-26 18:31:25 - Here1
+2026-12-26 18:31:25 - Here2
+2026-12-26 18:31:25 - Here3
+2026-12-26 18:31:25 - Here4
+2026-12-26 18:31:25 - Here5
+2026-12-26 18:31:25 - Here6
+2026-12-26 18:31:25 - Here7
+2026-12-26 18:31:25 - Here8
+2026-12-26 18:31:25 - Here9
+2026-12-26 18:31:25 - Here10
+2026-12-26 18:31:25 - Handling Key Up!
+2026-12-26 18:31:25 - Var Selected: 
+2026-12-26 18:31:25 - Here1
+2026-12-26 18:31:25 - Here2
+2026-12-26 18:31:25 - Here3
+2026-12-26 18:31:25 - Here4
+2026-12-26 18:31:25 - Here5
+2026-12-26 18:31:25 - Here6
+2026-12-26 18:31:25 - Here7
+2026-12-26 18:31:25 - Here8
+2026-12-26 18:31:25 - Here9
+2026-12-26 18:31:25 - Here10
+2026-12-26 18:31:25 - Handling Key Up!
+2026-12-26 18:31:25 - Var Selected: 
+2026-12-26 18:31:25 - Here1
+2026-12-26 18:31:25 - Here2
+2026-12-26 18:31:25 - Here3
+2026-12-26 18:31:25 - Here4
+2026-12-26 18:31:25 - Here5
+2026-12-26 18:31:25 - Here6
+2026-12-26 18:31:25 - Here7
+2026-12-26 18:31:25 - Here8
+2026-12-26 18:31:25 - Here9
+2026-12-26 18:31:25 - Here10
+2026-12-26 18:31:25 - Handling Key Up!
+2026-12-26 18:31:25 - Var Selected: 
+2026-12-26 18:31:25 - Here1
+2026-12-26 18:31:25 - Here2
+2026-12-26 18:31:25 - Here3
+2026-12-26 18:31:25 - Here4
+2026-12-26 18:31:25 - Here5
+2026-12-26 18:31:25 - Here6
+2026-12-26 18:31:25 - Here7
+2026-12-26 18:31:25 - Here8
+2026-12-26 18:31:25 - Here9
+2026-12-26 18:31:25 - Here10
+2026-12-26 18:31:25 - Handling Key Up!
+2026-12-26 18:31:25 - Var Selected: 
+2026-12-26 18:31:25 - Here1
+2026-12-26 18:31:25 - Here2
+2026-12-26 18:31:25 - Here3
+2026-12-26 18:31:25 - Here4
+2026-12-26 18:31:25 - Here5
+2026-12-26 18:31:25 - Here6
+2026-12-26 18:31:25 - Here7
+2026-12-26 18:31:25 - Here8
+2026-12-26 18:31:25 - Here9
+2026-12-26 18:31:25 - Here10
+2026-12-26 18:31:26 - Handling Key Up!
+2026-12-26 18:31:26 - Var Selected: 
+2026-12-26 18:31:26 - Here1
+2026-12-26 18:31:26 - Here2
+2026-12-26 18:31:26 - Here3
+2026-12-26 18:31:26 - Here4
+2026-12-26 18:31:26 - Here5
+2026-12-26 18:31:26 - Here6
+2026-12-26 18:31:26 - Here7
+2026-12-26 18:31:26 - Here8
+2026-12-26 18:31:26 - Here9
+2026-12-26 18:31:26 - Here10
+2026-12-26 18:31:26 - Handling Key Up!
+2026-12-26 18:31:26 - Var Selected: 
+2026-12-26 18:31:26 - Here1
+2026-12-26 18:31:26 - Here2
+2026-12-26 18:31:26 - Here3
+2026-12-26 18:31:26 - Here4
+2026-12-26 18:31:26 - Here5
+2026-12-26 18:31:26 - Here6
+2026-12-26 18:31:26 - Here7
+2026-12-26 18:31:26 - Here8
+2026-12-26 18:31:26 - Here9
+2026-12-26 18:31:26 - Here10
+2026-12-26 18:31:26 - Handling Key Up!
+2026-12-26 18:31:26 - Var Selected: 
+2026-12-26 18:31:26 - Here1
+2026-12-26 18:31:26 - Here2
+2026-12-26 18:31:26 - Here3
+2026-12-26 18:31:26 - Here4
+2026-12-26 18:31:26 - Here5
+2026-12-26 18:31:26 - Here6
+2026-12-26 18:31:26 - Here7
+2026-12-26 18:31:26 - Here8
+2026-12-26 18:31:26 - Here9
+2026-12-26 18:31:26 - Here10
+2026-12-26 18:31:26 - Handling Key Up!
+2026-12-26 18:31:26 - Var Selected: 
+2026-12-26 18:31:26 - Here1
+2026-12-26 18:31:26 - Here2
+2026-12-26 18:31:26 - Here3
+2026-12-26 18:31:26 - Here4
+2026-12-26 18:31:26 - Here5
+2026-12-26 18:31:26 - Here6
+2026-12-26 18:31:26 - Here7
+2026-12-26 18:31:26 - Here8
+2026-12-26 18:31:26 - Here9
+2026-12-26 18:31:26 - Here10
+2026-12-26 18:31:27 - Handling Key Up!
+2026-12-26 18:31:27 - Var Selected: 
+2026-12-26 18:31:27 - Here1
+2026-12-26 18:31:27 - Here2
+2026-12-26 18:31:27 - Here3
+2026-12-26 18:31:27 - Here4
+2026-12-26 18:31:27 - Here5
+2026-12-26 18:31:27 - Here6
+2026-12-26 18:31:27 - Here7
+2026-12-26 18:31:27 - Here8
+2026-12-26 18:31:27 - Here9
+2026-12-26 18:31:27 - Here10
+2026-12-26 18:31:27 - Handling Key Up!
+2026-12-26 18:31:27 - Var Selected: 
+2026-12-26 18:31:27 - Here1
+2026-12-26 18:31:27 - Here2
+2026-12-26 18:31:27 - Here3
+2026-12-26 18:31:27 - Here4
+2026-12-26 18:31:27 - Here5
+2026-12-26 18:31:27 - Here6
+2026-12-26 18:31:27 - Here7
+2026-12-26 18:31:27 - Here8
+2026-12-26 18:31:27 - Here9
+2026-12-26 18:31:27 - Here10
+2026-12-26 18:31:27 - Handling Key Up!
+2026-12-26 18:31:27 - Var Selected: 
+2026-12-26 18:31:27 - Here1
+2026-12-26 18:31:27 - Here2
+2026-12-26 18:31:27 - Here3
+2026-12-26 18:31:27 - Here4
+2026-12-26 18:31:27 - Here5
+2026-12-26 18:31:27 - Here6
+2026-12-26 18:31:27 - Here7
+2026-12-26 18:31:27 - Here8
+2026-12-26 18:31:27 - Here9
+2026-12-26 18:31:27 - Here10
+2026-12-26 18:31:28 - Handling Key Up!
+2026-12-26 18:31:28 - Var Selected: 
+2026-12-26 18:31:28 - Here1
+2026-12-26 18:31:28 - Here2
+2026-12-26 18:31:28 - Here3
+2026-12-26 18:31:28 - Here4
+2026-12-26 18:31:28 - Here5
+2026-12-26 18:31:28 - Here6
+2026-12-26 18:31:28 - Here7
+2026-12-26 18:31:28 - Here8
+2026-12-26 18:31:28 - Here9
+2026-12-26 18:31:28 - Here10
+2026-12-26 18:31:28 - Handling Key Up!
+2026-12-26 18:31:28 - Var Selected: 
+2026-12-26 18:31:28 - Here1
+2026-12-26 18:31:28 - Here2
+2026-12-26 18:31:28 - Here3
+2026-12-26 18:31:28 - Here4
+2026-12-26 18:31:28 - Here5
+2026-12-26 18:31:28 - Here6
+2026-12-26 18:31:28 - Here7
+2026-12-26 18:31:28 - Here8
+2026-12-26 18:31:28 - Here9
+2026-12-26 18:31:28 - Here10
+2026-12-26 18:31:29 - Handling Key Up!
+2026-12-26 18:31:29 - Var Selected: 
+2026-12-26 18:31:29 - Here1
+2026-12-26 18:31:29 - Here2
+2026-12-26 18:31:29 - Here3
+2026-12-26 18:31:29 - Here4
+2026-12-26 18:31:29 - Here5
+2026-12-26 18:31:29 - Here6
+2026-12-26 18:31:29 - Here7
+2026-12-26 18:31:29 - Here8
+2026-12-26 18:31:29 - Here9
+2026-12-26 18:31:29 - Here10
+2026-12-26 18:31:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:31:29 - Update Selection in Progress!
+2026-12-26 18:31:29 - Updated Selection!
+2026-12-26 18:31:29 - Handling Key Up!
+2026-12-26 18:31:29 - Var Selected: 
+2026-12-26 18:31:29 - Here1
+2026-12-26 18:31:29 - Here2
+2026-12-26 18:31:29 - Here3
+2026-12-26 18:31:29 - Here4
+2026-12-26 18:31:29 - Here5
+2026-12-26 18:31:29 - Here6
+2026-12-26 18:31:29 - Here7
+2026-12-26 18:31:29 - Here8
+2026-12-26 18:31:29 - Here9
+2026-12-26 18:31:29 - Here10
+2026-12-26 18:31:30 - Handling Key Up!
+2026-12-26 18:31:30 - Var Selected: 
+2026-12-26 18:31:30 - Here1
+2026-12-26 18:31:30 - Here2
+2026-12-26 18:31:30 - Here3
+2026-12-26 18:31:30 - Here4
+2026-12-26 18:31:30 - Here5
+2026-12-26 18:31:30 - Here6
+2026-12-26 18:31:30 - Here7
+2026-12-26 18:31:30 - Here8
+2026-12-26 18:31:30 - Down key pressed
+2026-12-26 18:31:30 - Current Index: -1
+2026-12-26 18:31:30 - Next Index: 0
+2026-12-26 18:31:30 - Set Selectd Panel came here!
+2026-12-26 18:31:30 - Current Panel: 0
+2026-12-26 18:31:30 - Update Selection in Progress!
+2026-12-26 18:31:30 - Updated Selection!
+2026-12-26 18:31:30 - Updated Panels
+2026-12-26 18:31:30 - -------------------------------------------------------------------
+2026-12-26 18:31:30 - Here9
+2026-12-26 18:31:30 - Here10
+2026-12-26 18:31:30 - Handling Key Up!
+2026-12-26 18:31:30 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:30 - Here1
+2026-12-26 18:31:30 - Here2
+2026-12-26 18:31:30 - Here3
+2026-12-26 18:31:30 - Here4
+2026-12-26 18:31:30 - Here5
+2026-12-26 18:31:30 - Here6
+2026-12-26 18:31:30 - Here7
+2026-12-26 18:31:30 - Here8
+2026-12-26 18:31:30 - Down key pressed
+2026-12-26 18:31:30 - Current Index: 0
+2026-12-26 18:31:30 - Next Index: 1
+2026-12-26 18:31:30 - Set Selectd Panel came here!
+2026-12-26 18:31:30 - Current Panel: 1
+2026-12-26 18:31:30 - Update Selection in Progress!
+2026-12-26 18:31:30 - Updated Selection!
+2026-12-26 18:31:30 - Updated Panels
+2026-12-26 18:31:30 - -------------------------------------------------------------------
+2026-12-26 18:31:30 - Here9
+2026-12-26 18:31:30 - Here10
+2026-12-26 18:31:31 - Handling Key Up!
+2026-12-26 18:31:31 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:31 - Here1
+2026-12-26 18:31:31 - Here2
+2026-12-26 18:31:31 - Here3
+2026-12-26 18:31:31 - Here4
+2026-12-26 18:31:31 - Here5
+2026-12-26 18:31:31 - Here6
+2026-12-26 18:31:31 - Here7
+2026-12-26 18:31:31 - Here8
+2026-12-26 18:31:31 - Down key pressed
+2026-12-26 18:31:31 - Current Index: 1
+2026-12-26 18:31:31 - Next Index: 2
+2026-12-26 18:31:31 - Set Selectd Panel came here!
+2026-12-26 18:31:31 - Current Panel: 2
+2026-12-26 18:31:31 - Update Selection in Progress!
+2026-12-26 18:31:31 - Updated Selection!
+2026-12-26 18:31:31 - Updated Panels
+2026-12-26 18:31:31 - -------------------------------------------------------------------
+2026-12-26 18:31:31 - Here9
+2026-12-26 18:31:31 - Here10
+2026-12-26 18:31:31 - Handling Key Up!
+2026-12-26 18:31:31 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:31 - Here1
+2026-12-26 18:31:31 - Here2
+2026-12-26 18:31:31 - Here3
+2026-12-26 18:31:31 - Here4
+2026-12-26 18:31:31 - Here5
+2026-12-26 18:31:31 - Here6
+2026-12-26 18:31:31 - Here7
+2026-12-26 18:31:31 - Here8
+2026-12-26 18:31:31 - Down key pressed
+2026-12-26 18:31:31 - Current Index: 2
+2026-12-26 18:31:31 - Next Index: 2
+2026-12-26 18:31:31 - Here9
+2026-12-26 18:31:31 - Here10
+2026-12-26 18:31:31 - Handling Key Up!
+2026-12-26 18:31:31 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:31 - Here1
+2026-12-26 18:31:31 - Here2
+2026-12-26 18:31:31 - Here3
+2026-12-26 18:31:31 - Here4
+2026-12-26 18:31:31 - Here5
+2026-12-26 18:31:31 - Here6
+2026-12-26 18:31:31 - Here7
+2026-12-26 18:31:31 - Here8
+2026-12-26 18:31:31 - Down key pressed
+2026-12-26 18:31:31 - Current Index: 2
+2026-12-26 18:31:31 - Next Index: 2
+2026-12-26 18:31:31 - Here9
+2026-12-26 18:31:31 - Here10
+2026-12-26 18:31:33 - Handling Key Up!
+2026-12-26 18:31:33 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:33 - Here1
+2026-12-26 18:31:33 - Here2
+2026-12-26 18:31:33 - Here3
+2026-12-26 18:31:33 - Here4
+2026-12-26 18:31:33 - Here5
+2026-12-26 18:31:33 - Here6
+2026-12-26 18:31:33 - Here7
+2026-12-26 18:31:33 - Here8
+2026-12-26 18:31:33 - Down Up pressed
+2026-12-26 18:31:33 - Current Index: 2
+2026-12-26 18:31:33 - Next Index: 1
+2026-12-26 18:31:33 - Set Selectd Panel came here!
+2026-12-26 18:31:33 - Current Panel: 1
+2026-12-26 18:31:33 - Update Selection in Progress!
+2026-12-26 18:31:33 - Updated Selection!
+2026-12-26 18:31:33 - Updated Panels
+2026-12-26 18:31:33 - -------------------------------------------------------------------
+2026-12-26 18:31:33 - Here9
+2026-12-26 18:31:33 - Here10
+2026-12-26 18:31:34 - Handling Key Up!
+2026-12-26 18:31:34 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:34 - Here1
+2026-12-26 18:31:34 - Here2
+2026-12-26 18:31:34 - Here3
+2026-12-26 18:31:34 - Here4
+2026-12-26 18:31:34 - Here5
+2026-12-26 18:31:34 - Here6
+2026-12-26 18:31:34 - Here7
+2026-12-26 18:31:34 - Here8
+2026-12-26 18:31:34 - Down Up pressed
+2026-12-26 18:31:34 - Current Index: 1
+2026-12-26 18:31:34 - Next Index: 0
+2026-12-26 18:31:34 - Set Selectd Panel came here!
+2026-12-26 18:31:34 - Current Panel: 0
+2026-12-26 18:31:34 - Update Selection in Progress!
+2026-12-26 18:31:34 - Updated Selection!
+2026-12-26 18:31:34 - Updated Panels
+2026-12-26 18:31:34 - -------------------------------------------------------------------
+2026-12-26 18:31:34 - Here9
+2026-12-26 18:31:34 - Here10
+2026-12-26 18:31:34 - Handling Key Up!
+2026-12-26 18:31:34 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:34 - Here1
+2026-12-26 18:31:34 - Here2
+2026-12-26 18:31:34 - Here3
+2026-12-26 18:31:34 - Here4
+2026-12-26 18:31:34 - Here5
+2026-12-26 18:31:34 - Here6
+2026-12-26 18:31:34 - Here7
+2026-12-26 18:31:34 - Here8
+2026-12-26 18:31:34 - Down Up pressed
+2026-12-26 18:31:34 - Current Index: 0
+2026-12-26 18:31:34 - Next Index: 0
+2026-12-26 18:31:34 - Here9
+2026-12-26 18:31:34 - Here10
+2026-12-26 18:31:36 - Handling Key Up!
+2026-12-26 18:31:36 - Var Selected: Avalonia.Controls.StackPanel
+2026-12-26 18:31:36 - Here1
+2026-12-26 18:31:36 - Import
+2026-12-26 18:31:36 - Here2
+2026-12-26 18:31:36 - Here3
+2026-12-26 18:31:36 - Here4
+2026-12-26 18:31:36 - Here5
+2026-12-26 18:31:36 - Here6
+2026-12-26 18:31:36 - Here7
+2026-12-26 18:31:36 - Here8
+2026-12-26 18:31:36 - Here9
+2026-12-26 18:31:36 - Here10
+2026-12-26 18:31:40 - Loading Each
+2026-12-26 18:31:40 - Reordering!
+2026-12-26 18:31:40 - Loaded Each!
+2026-12-26 18:31:46 - Auto Save in Progress!
+2026-12-26 18:31:46 - Closing!
+2026-12-26 18:31:48 - Hello
+2026-12-26 18:31:48 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:31:48 - Loaded Limit: 2
+2026-12-26 18:31:48 - EntryManager loaded all panel
+2026-12-26 18:31:48 - Loading config from: C:\Users\HP\AppData\Roaming\Copier\.copierconf
+2026-12-26 18:31:48 - Loaded Limit: 2
+2026-12-26 18:31:48 - Entry Manager Object Created!
+2026-12-26 18:31:48 - Selected Panel: 
+2026-12-26 18:31:48 - Is Update Possible: True
+2026-12-26 18:31:48 - UI Manager Object Created!
+2026-12-26 18:31:48 - Auto Save Service Object Created!
+2026-12-26 18:31:48 - Search Service Object Created!
+2026-12-26 18:31:48 - keyboard Manager Object Created!
+2026-12-26 18:31:48 - Auto Loading in Progress!
+2026-12-26 18:31:48 - Loading!
+2026-12-26 18:31:48 - Loading Each
+2026-12-26 18:31:48 - Reordering!
+2026-12-26 18:31:48 - Loaded Each!
+2026-12-26 18:31:48 - Loaded!
+2026-12-26 18:31:48 - Auto loading complete!
+2026-12-26 18:31:48 - No of Panel: 3
+2026-12-26 18:32:03 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:03 - Update Selection in Progress!
+2026-12-26 18:32:03 - Updated Selection!
+2026-12-26 18:32:03 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:03 - Update Selection in Progress!
+2026-12-26 18:32:03 - Updated Selection!
+2026-12-26 18:32:05 - Handling Key Up!
+2026-12-26 18:32:05 - Var Selected: 
+2026-12-26 18:32:05 - Here1
+2026-12-26 18:32:05 - Here2
+2026-12-26 18:32:05 - Here3
+2026-12-26 18:32:05 - Here4
+2026-12-26 18:32:05 - Here5
+2026-12-26 18:32:05 - Here6
+2026-12-26 18:32:05 - Here7
+2026-12-26 18:32:05 - Here8
+2026-12-26 18:32:05 - Here9
+2026-12-26 18:32:05 - Here10
+2026-12-26 18:32:05 - Handling Key Up!
+2026-12-26 18:32:05 - Var Selected: 
+2026-12-26 18:32:05 - Here1
+2026-12-26 18:32:05 - Here2
+2026-12-26 18:32:05 - Here3
+2026-12-26 18:32:05 - Here4
+2026-12-26 18:32:05 - Here5
+2026-12-26 18:32:05 - Here6
+2026-12-26 18:32:05 - Here7
+2026-12-26 18:32:05 - Here8
+2026-12-26 18:32:05 - Here9
+2026-12-26 18:32:05 - Here10
+2026-12-26 18:32:05 - Handling Key Up!
+2026-12-26 18:32:05 - Var Selected: 
+2026-12-26 18:32:05 - Here1
+2026-12-26 18:32:05 - Here2
+2026-12-26 18:32:05 - Here3
+2026-12-26 18:32:05 - Here4
+2026-12-26 18:32:05 - Here5
+2026-12-26 18:32:05 - Here6
+2026-12-26 18:32:05 - Here7
+2026-12-26 18:32:05 - Here8
+2026-12-26 18:32:05 - Here9
+2026-12-26 18:32:05 - Here10
+2026-12-26 18:32:06 - Handling Key Up!
+2026-12-26 18:32:06 - Var Selected: 
+2026-12-26 18:32:06 - Here1
+2026-12-26 18:32:06 - Here2
+2026-12-26 18:32:06 - Here3
+2026-12-26 18:32:06 - Here4
+2026-12-26 18:32:06 - Here5
+2026-12-26 18:32:06 - Here6
+2026-12-26 18:32:06 - Here7
+2026-12-26 18:32:06 - Here8
+2026-12-26 18:32:06 - Here9
+2026-12-26 18:32:06 - Here10
+2026-12-26 18:32:06 - Handling Key Up!
+2026-12-26 18:32:06 - Var Selected: 
+2026-12-26 18:32:06 - Here1
+2026-12-26 18:32:06 - Here2
+2026-12-26 18:32:06 - Here3
+2026-12-26 18:32:06 - Here4
+2026-12-26 18:32:06 - Here5
+2026-12-26 18:32:06 - Here6
+2026-12-26 18:32:06 - Here7
+2026-12-26 18:32:06 - Here8
+2026-12-26 18:32:06 - Here9
+2026-12-26 18:32:06 - Here10
+2026-12-26 18:32:07 - Handling Key Up!
+2026-12-26 18:32:07 - Var Selected: 
+2026-12-26 18:32:07 - Here1
+2026-12-26 18:32:07 - Here2
+2026-12-26 18:32:07 - Here3
+2026-12-26 18:32:07 - Here4
+2026-12-26 18:32:07 - Here5
+2026-12-26 18:32:07 - Here6
+2026-12-26 18:32:07 - Here7
+2026-12-26 18:32:07 - Here8
+2026-12-26 18:32:07 - Here9
+2026-12-26 18:32:07 - Here10
+2026-12-26 18:32:07 - Handling Key Up!
+2026-12-26 18:32:07 - Var Selected: 
+2026-12-26 18:32:07 - Here1
+2026-12-26 18:32:07 - Here2
+2026-12-26 18:32:07 - Here3
+2026-12-26 18:32:07 - Here4
+2026-12-26 18:32:07 - Here5
+2026-12-26 18:32:07 - Here6
+2026-12-26 18:32:07 - Here7
+2026-12-26 18:32:07 - Here8
+2026-12-26 18:32:07 - Here9
+2026-12-26 18:32:07 - Here10
+2026-12-26 18:32:07 - Handling Key Up!
+2026-12-26 18:32:07 - Var Selected: 
+2026-12-26 18:32:07 - Here1
+2026-12-26 18:32:07 - Here2
+2026-12-26 18:32:07 - Here3
+2026-12-26 18:32:07 - Here4
+2026-12-26 18:32:07 - Here5
+2026-12-26 18:32:07 - Here6
+2026-12-26 18:32:07 - Here7
+2026-12-26 18:32:07 - Here8
+2026-12-26 18:32:07 - Here9
+2026-12-26 18:32:07 - Here10
+2026-12-26 18:32:09 - Reordering!
+2026-12-26 18:32:09 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:09 - Update Selection in Progress!
+2026-12-26 18:32:09 - Updated Selection!
+2026-12-26 18:32:17 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:17 - Update Selection in Progress!
+2026-12-26 18:32:17 - Updated Selection!
+2026-12-26 18:32:17 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:17 - Update Selection in Progress!
+2026-12-26 18:32:17 - Updated Selection!
+2026-12-26 18:32:18 - Handling Key Up!
+2026-12-26 18:32:18 - Var Selected: 
+2026-12-26 18:32:18 - Here1
+2026-12-26 18:32:18 - Here2
+2026-12-26 18:32:18 - Here3
+2026-12-26 18:32:18 - Here4
+2026-12-26 18:32:18 - Here5
+2026-12-26 18:32:18 - Here6
+2026-12-26 18:32:18 - Here7
+2026-12-26 18:32:18 - Here8
+2026-12-26 18:32:18 - Here9
+2026-12-26 18:32:18 - Here10
+2026-12-26 18:32:19 - Handling Key Up!
+2026-12-26 18:32:19 - Var Selected: 
+2026-12-26 18:32:19 - Here1
+2026-12-26 18:32:19 - Here2
+2026-12-26 18:32:19 - Here3
+2026-12-26 18:32:19 - Here4
+2026-12-26 18:32:19 - Here5
+2026-12-26 18:32:19 - Here6
+2026-12-26 18:32:19 - Here7
+2026-12-26 18:32:19 - Here8
+2026-12-26 18:32:19 - Here9
+2026-12-26 18:32:19 - Here10
+2026-12-26 18:32:19 - Handling Key Up!
+2026-12-26 18:32:19 - Var Selected: 
+2026-12-26 18:32:19 - Here1
+2026-12-26 18:32:19 - Here2
+2026-12-26 18:32:19 - Here3
+2026-12-26 18:32:19 - Here4
+2026-12-26 18:32:19 - Here5
+2026-12-26 18:32:19 - Here6
+2026-12-26 18:32:19 - Here7
+2026-12-26 18:32:19 - Here8
+2026-12-26 18:32:19 - Here9
+2026-12-26 18:32:19 - Here10
+2026-12-26 18:32:20 - Handling Key Up!
+2026-12-26 18:32:20 - Var Selected: 
+2026-12-26 18:32:20 - Here1
+2026-12-26 18:32:20 - Here2
+2026-12-26 18:32:20 - Here3
+2026-12-26 18:32:20 - Here4
+2026-12-26 18:32:20 - Here5
+2026-12-26 18:32:20 - Here6
+2026-12-26 18:32:20 - Here7
+2026-12-26 18:32:20 - Here8
+2026-12-26 18:32:20 - Here9
+2026-12-26 18:32:20 - Here10
+2026-12-26 18:32:20 - Handling Key Up!
+2026-12-26 18:32:20 - Var Selected: 
+2026-12-26 18:32:20 - Here1
+2026-12-26 18:32:20 - Here2
+2026-12-26 18:32:20 - Here3
+2026-12-26 18:32:20 - Here4
+2026-12-26 18:32:20 - Here5
+2026-12-26 18:32:20 - Here6
+2026-12-26 18:32:20 - Here7
+2026-12-26 18:32:20 - Here8
+2026-12-26 18:32:20 - Here9
+2026-12-26 18:32:20 - Here10
+2026-12-26 18:32:20 - Handling Key Up!
+2026-12-26 18:32:20 - Var Selected: 
+2026-12-26 18:32:20 - Here1
+2026-12-26 18:32:20 - Here2
+2026-12-26 18:32:20 - Here3
+2026-12-26 18:32:20 - Here4
+2026-12-26 18:32:20 - Here5
+2026-12-26 18:32:20 - Here6
+2026-12-26 18:32:20 - Here7
+2026-12-26 18:32:20 - Here8
+2026-12-26 18:32:20 - Here9
+2026-12-26 18:32:20 - Here10
+2026-12-26 18:32:21 - Handling Key Up!
+2026-12-26 18:32:21 - Var Selected: 
+2026-12-26 18:32:21 - Here1
+2026-12-26 18:32:21 - Here2
+2026-12-26 18:32:21 - Here3
+2026-12-26 18:32:21 - Here4
+2026-12-26 18:32:21 - Here5
+2026-12-26 18:32:21 - Here6
+2026-12-26 18:32:21 - Here7
+2026-12-26 18:32:21 - Here8
+2026-12-26 18:32:21 - Here9
+2026-12-26 18:32:21 - Here10
+2026-12-26 18:32:21 - Handling Key Up!
+2026-12-26 18:32:21 - Var Selected: 
+2026-12-26 18:32:21 - Here1
+2026-12-26 18:32:21 - Here2
+2026-12-26 18:32:21 - Here3
+2026-12-26 18:32:21 - Here4
+2026-12-26 18:32:21 - Here5
+2026-12-26 18:32:21 - Here6
+2026-12-26 18:32:21 - Here7
+2026-12-26 18:32:21 - Here8
+2026-12-26 18:32:21 - Here9
+2026-12-26 18:32:21 - Here10
+2026-12-26 18:32:22 - Handling Key Up!
+2026-12-26 18:32:22 - Var Selected: 
+2026-12-26 18:32:22 - Here1
+2026-12-26 18:32:22 - Here2
+2026-12-26 18:32:22 - Here3
+2026-12-26 18:32:22 - Here4
+2026-12-26 18:32:22 - Here5
+2026-12-26 18:32:22 - Here6
+2026-12-26 18:32:22 - Here7
+2026-12-26 18:32:22 - Here8
+2026-12-26 18:32:22 - Here9
+2026-12-26 18:32:22 - Here10
+2026-12-26 18:32:22 - Handling Key Up!
+2026-12-26 18:32:22 - Var Selected: 
+2026-12-26 18:32:22 - Here1
+2026-12-26 18:32:22 - Here2
+2026-12-26 18:32:22 - Here3
+2026-12-26 18:32:22 - Here4
+2026-12-26 18:32:22 - Here5
+2026-12-26 18:32:22 - Here6
+2026-12-26 18:32:22 - Here7
+2026-12-26 18:32:22 - Here8
+2026-12-26 18:32:22 - Here9
+2026-12-26 18:32:22 - Here10
+2026-12-26 18:32:24 - Reordering!
+2026-12-26 18:32:24 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:24 - Update Selection in Progress!
+2026-12-26 18:32:24 - Updated Selection!
+2026-12-26 18:32:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:29 - Update Selection in Progress!
+2026-12-26 18:32:29 - Updated Selection!
+2026-12-26 18:32:29 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:29 - Update Selection in Progress!
+2026-12-26 18:32:29 - Updated Selection!
+2026-12-26 18:32:31 - Handling Key Up!
+2026-12-26 18:32:31 - Var Selected: 
+2026-12-26 18:32:31 - Here1
+2026-12-26 18:32:31 - Here2
+2026-12-26 18:32:31 - Here3
+2026-12-26 18:32:31 - Here4
+2026-12-26 18:32:31 - Here5
+2026-12-26 18:32:31 - Here6
+2026-12-26 18:32:31 - Here7
+2026-12-26 18:32:31 - Here8
+2026-12-26 18:32:31 - Here9
+2026-12-26 18:32:31 - Here10
+2026-12-26 18:32:31 - Handling Key Up!
+2026-12-26 18:32:31 - Var Selected: 
+2026-12-26 18:32:31 - Here1
+2026-12-26 18:32:31 - Here2
+2026-12-26 18:32:31 - Here3
+2026-12-26 18:32:31 - Here4
+2026-12-26 18:32:31 - Here5
+2026-12-26 18:32:31 - Here6
+2026-12-26 18:32:31 - Here7
+2026-12-26 18:32:31 - Here8
+2026-12-26 18:32:31 - Here9
+2026-12-26 18:32:31 - Here10
+2026-12-26 18:32:31 - Handling Key Up!
+2026-12-26 18:32:31 - Var Selected: 
+2026-12-26 18:32:31 - Here1
+2026-12-26 18:32:31 - Here2
+2026-12-26 18:32:31 - Here3
+2026-12-26 18:32:31 - Here4
+2026-12-26 18:32:31 - Here5
+2026-12-26 18:32:31 - Here6
+2026-12-26 18:32:31 - Here7
+2026-12-26 18:32:31 - Here8
+2026-12-26 18:32:31 - Here9
+2026-12-26 18:32:31 - Here10
+2026-12-26 18:32:32 - Handling Key Up!
+2026-12-26 18:32:32 - Var Selected: 
+2026-12-26 18:32:32 - Here1
+2026-12-26 18:32:32 - Here2
+2026-12-26 18:32:32 - Here3
+2026-12-26 18:32:32 - Here4
+2026-12-26 18:32:32 - Here5
+2026-12-26 18:32:32 - Here6
+2026-12-26 18:32:32 - Here7
+2026-12-26 18:32:32 - Here8
+2026-12-26 18:32:32 - Here9
+2026-12-26 18:32:32 - Here10
+2026-12-26 18:32:32 - Handling Key Up!
+2026-12-26 18:32:32 - Var Selected: 
+2026-12-26 18:32:32 - Here1
+2026-12-26 18:32:32 - Here2
+2026-12-26 18:32:32 - Here3
+2026-12-26 18:32:32 - Here4
+2026-12-26 18:32:32 - Here5
+2026-12-26 18:32:32 - Here6
+2026-12-26 18:32:32 - Here7
+2026-12-26 18:32:32 - Here8
+2026-12-26 18:32:32 - Here9
+2026-12-26 18:32:32 - Here10
+2026-12-26 18:32:33 - Handling Key Up!
+2026-12-26 18:32:33 - Var Selected: 
+2026-12-26 18:32:33 - Here1
+2026-12-26 18:32:33 - Here2
+2026-12-26 18:32:33 - Here3
+2026-12-26 18:32:33 - Here4
+2026-12-26 18:32:33 - Here5
+2026-12-26 18:32:33 - Here6
+2026-12-26 18:32:33 - Here7
+2026-12-26 18:32:33 - Here8
+2026-12-26 18:32:33 - Here9
+2026-12-26 18:32:33 - Here10
+2026-12-26 18:32:34 - Handling Key Up!
+2026-12-26 18:32:34 - Var Selected: 
+2026-12-26 18:32:34 - Here1
+2026-12-26 18:32:34 - Here2
+2026-12-26 18:32:34 - Here3
+2026-12-26 18:32:34 - Here4
+2026-12-26 18:32:34 - Here5
+2026-12-26 18:32:34 - Here6
+2026-12-26 18:32:34 - Here7
+2026-12-26 18:32:34 - Here8
+2026-12-26 18:32:34 - Here9
+2026-12-26 18:32:34 - Here10
+2026-12-26 18:32:34 - Handling Key Up!
+2026-12-26 18:32:34 - Var Selected: 
+2026-12-26 18:32:34 - Here1
+2026-12-26 18:32:34 - Here2
+2026-12-26 18:32:34 - Here3
+2026-12-26 18:32:34 - Here4
+2026-12-26 18:32:34 - Here5
+2026-12-26 18:32:34 - Here6
+2026-12-26 18:32:34 - Here7
+2026-12-26 18:32:34 - Here8
+2026-12-26 18:32:34 - Here9
+2026-12-26 18:32:34 - Here10
+2026-12-26 18:32:34 - Handling Key Up!
+2026-12-26 18:32:34 - Var Selected: 
+2026-12-26 18:32:34 - Here1
+2026-12-26 18:32:34 - Here2
+2026-12-26 18:32:34 - Here3
+2026-12-26 18:32:34 - Here4
+2026-12-26 18:32:34 - Here5
+2026-12-26 18:32:34 - Here6
+2026-12-26 18:32:34 - Here7
+2026-12-26 18:32:34 - Here8
+2026-12-26 18:32:34 - Here9
+2026-12-26 18:32:34 - Here10
+2026-12-26 18:32:36 - Reordering!
+2026-12-26 18:32:36 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:36 - Update Selection in Progress!
+2026-12-26 18:32:36 - Updated Selection!
+2026-12-26 18:32:41 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:41 - Update Selection in Progress!
+2026-12-26 18:32:41 - Updated Selection!
+2026-12-26 18:32:41 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:41 - Update Selection in Progress!
+2026-12-26 18:32:41 - Updated Selection!
+2026-12-26 18:32:42 - Handling Key Up!
+2026-12-26 18:32:42 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:42 - Handling Key Up!
+2026-12-26 18:32:42 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:43 - Handling Key Up!
+2026-12-26 18:32:43 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:43 - Handling Key Up!
+2026-12-26 18:32:43 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:44 - Handling Key Up!
+2026-12-26 18:32:44 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:45 - Handling Key Up!
+2026-12-26 18:32:45 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:46 - Handling Key Up!
+2026-12-26 18:32:46 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:46 - Handling Key Up!
+2026-12-26 18:32:46 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:46 - Handling Key Up!
+2026-12-26 18:32:46 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:46 - Handling Key Up!
+2026-12-26 18:32:46 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:47 - Handling Key Up!
+2026-12-26 18:32:47 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:47 - Reordering!
+2026-12-26 18:32:47 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:47 - Update Selection in Progress!
+2026-12-26 18:32:47 - Updated Selection!
+2026-12-26 18:32:47 - Handling Key Up!
+2026-12-26 18:32:47 - Var Selected: 
+2026-12-26 18:32:47 - Here1
+2026-12-26 18:32:47 - Here2
+2026-12-26 18:32:47 - Here3
+2026-12-26 18:32:47 - Here4
+2026-12-26 18:32:47 - Here5
+2026-12-26 18:32:47 - Here6
+2026-12-26 18:32:47 - Here7
+2026-12-26 18:32:47 - Here8
+2026-12-26 18:32:47 - Here9
+2026-12-26 18:32:47 - Here10
+2026-12-26 18:32:51 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:51 - Update Selection in Progress!
+2026-12-26 18:32:51 - Updated Selection!
+2026-12-26 18:32:51 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:51 - Update Selection in Progress!
+2026-12-26 18:32:51 - Updated Selection!
+2026-12-26 18:32:53 - Handling Key Up!
+2026-12-26 18:32:53 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:53 - Handling Key Up!
+2026-12-26 18:32:53 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:54 - Handling Key Up!
+2026-12-26 18:32:54 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:54 - Handling Key Up!
+2026-12-26 18:32:54 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:55 - Handling Key Up!
+2026-12-26 18:32:55 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:55 - Handling Key Up!
+2026-12-26 18:32:55 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:55 - Handling Key Up!
+2026-12-26 18:32:55 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:55 - Handling Key Up!
+2026-12-26 18:32:55 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:56 - Handling Key Up!
+2026-12-26 18:32:56 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:56 - Handling Key Up!
+2026-12-26 18:32:56 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:58 - Reordering!
+2026-12-26 18:32:58 - Set Selectd Panel came here! As it is not null making it null
+2026-12-26 18:32:58 - Update Selection in Progress!
+2026-12-26 18:32:58 - Updated Selection!
+2026-12-26 18:33:02 - Auto Save in Progress!

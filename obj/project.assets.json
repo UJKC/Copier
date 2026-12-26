@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "Avalonia/11.3.0": {
@@ -544,6 +544,12 @@
         },
         "build": {
           "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "TinyMCE/8.12.0": {
+        "type": "package",
+        "build": {
+          "build/TinyMCE.targets": {}
         }
       },
       "Tmds.DBus.Protocol/0.21.2": {
@@ -1394,6 +1400,254 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "TinyMCE/8.12.0": {
+      "sha512": "KeSLLfyVpG+aFlt9eROKzwoEfTlXqCECQ2OUBsF4difxlrhi4pZuIpI4hVpqobEl/ZErhHZiDAYavpgBXrpBgw==",
+      "type": "package",
+      "path": "tinymce/8.12.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/TinyMCE.targets",
+        "content/scripts/tinymce/icons/default/icons.js",
+        "content/scripts/tinymce/icons/default/icons.min.js",
+        "content/scripts/tinymce/langs/README.md",
+        "content/scripts/tinymce/license.md",
+        "content/scripts/tinymce/models/dom/model.js",
+        "content/scripts/tinymce/models/dom/model.min.js",
+        "content/scripts/tinymce/notices.txt",
+        "content/scripts/tinymce/plugins/accordion/plugin.js",
+        "content/scripts/tinymce/plugins/accordion/plugin.min.js",
+        "content/scripts/tinymce/plugins/advlist/plugin.js",
+        "content/scripts/tinymce/plugins/advlist/plugin.min.js",
+        "content/scripts/tinymce/plugins/anchor/plugin.js",
+        "content/scripts/tinymce/plugins/anchor/plugin.min.js",
+        "content/scripts/tinymce/plugins/autolink/plugin.js",
+        "content/scripts/tinymce/plugins/autolink/plugin.min.js",
+        "content/scripts/tinymce/plugins/autoresize/plugin.js",
+        "content/scripts/tinymce/plugins/autoresize/plugin.min.js",
+        "content/scripts/tinymce/plugins/autosave/plugin.js",
+        "content/scripts/tinymce/plugins/autosave/plugin.min.js",
+        "content/scripts/tinymce/plugins/charmap/plugin.js",
+        "content/scripts/tinymce/plugins/charmap/plugin.min.js",
+        "content/scripts/tinymce/plugins/code/plugin.js",
+        "content/scripts/tinymce/plugins/code/plugin.min.js",
+        "content/scripts/tinymce/plugins/codesample/plugin.js",
+        "content/scripts/tinymce/plugins/codesample/plugin.min.js",
+        "content/scripts/tinymce/plugins/directionality/plugin.js",
+        "content/scripts/tinymce/plugins/directionality/plugin.min.js",
+        "content/scripts/tinymce/plugins/emoticons/js/emojiimages.js",
+        "content/scripts/tinymce/plugins/emoticons/js/emojiimages.min.js",
+        "content/scripts/tinymce/plugins/emoticons/js/emojis.js",
+        "content/scripts/tinymce/plugins/emoticons/js/emojis.min.js",
+        "content/scripts/tinymce/plugins/emoticons/plugin.js",
+        "content/scripts/tinymce/plugins/emoticons/plugin.min.js",
+        "content/scripts/tinymce/plugins/fullscreen/plugin.js",
+        "content/scripts/tinymce/plugins/fullscreen/plugin.min.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ar.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/bg-BG.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/bg_BG.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ca.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/cs.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/da.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/de.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/el.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/en.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/es.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/eu.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/fa.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/fi.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/fr-FR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/fr_FR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/he-IL.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/he_IL.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/hi.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/hr.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/hu-HU.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/hu_HU.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/id.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/it.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ja.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/kk.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ko-KR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ko_KR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ms.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/nb-NO.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/nb_NO.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/nl.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/pl.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/pt-BR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/pt-PT.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/pt_BR.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/pt_PT.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ro.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/ru.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/sk.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/sl-SI.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/sl_SI.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/sv-SE.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/sv_SE.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/th-TH.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/th_TH.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/tr.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/uk.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/vi.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/zh-CN.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/zh-TW.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/zh_CN.js",
+        "content/scripts/tinymce/plugins/help/js/i18n/keynav/zh_TW.js",
+        "content/scripts/tinymce/plugins/help/plugin.js",
+        "content/scripts/tinymce/plugins/help/plugin.min.js",
+        "content/scripts/tinymce/plugins/image/plugin.js",
+        "content/scripts/tinymce/plugins/image/plugin.min.js",
+        "content/scripts/tinymce/plugins/importcss/plugin.js",
+        "content/scripts/tinymce/plugins/importcss/plugin.min.js",
+        "content/scripts/tinymce/plugins/insertdatetime/plugin.js",
+        "content/scripts/tinymce/plugins/insertdatetime/plugin.min.js",
+        "content/scripts/tinymce/plugins/link/plugin.js",
+        "content/scripts/tinymce/plugins/link/plugin.min.js",
+        "content/scripts/tinymce/plugins/lists/plugin.js",
+        "content/scripts/tinymce/plugins/lists/plugin.min.js",
+        "content/scripts/tinymce/plugins/media/plugin.js",
+        "content/scripts/tinymce/plugins/media/plugin.min.js",
+        "content/scripts/tinymce/plugins/nonbreaking/plugin.js",
+        "content/scripts/tinymce/plugins/nonbreaking/plugin.min.js",
+        "content/scripts/tinymce/plugins/pagebreak/plugin.js",
+        "content/scripts/tinymce/plugins/pagebreak/plugin.min.js",
+        "content/scripts/tinymce/plugins/preview/plugin.js",
+        "content/scripts/tinymce/plugins/preview/plugin.min.js",
+        "content/scripts/tinymce/plugins/quickbars/plugin.js",
+        "content/scripts/tinymce/plugins/quickbars/plugin.min.js",
+        "content/scripts/tinymce/plugins/save/plugin.js",
+        "content/scripts/tinymce/plugins/save/plugin.min.js",
+        "content/scripts/tinymce/plugins/searchreplace/plugin.js",
+        "content/scripts/tinymce/plugins/searchreplace/plugin.min.js",
+        "content/scripts/tinymce/plugins/table/plugin.js",
+        "content/scripts/tinymce/plugins/table/plugin.min.js",
+        "content/scripts/tinymce/plugins/visualblocks/plugin.js",
+        "content/scripts/tinymce/plugins/visualblocks/plugin.min.js",
+        "content/scripts/tinymce/plugins/visualchars/plugin.js",
+        "content/scripts/tinymce/plugins/visualchars/plugin.min.js",
+        "content/scripts/tinymce/plugins/wordcount/plugin.js",
+        "content/scripts/tinymce/plugins/wordcount/plugin.min.js",
+        "content/scripts/tinymce/skins/content/dark/content.css",
+        "content/scripts/tinymce/skins/content/dark/content.js",
+        "content/scripts/tinymce/skins/content/dark/content.min.css",
+        "content/scripts/tinymce/skins/content/dark/content.min.ts",
+        "content/scripts/tinymce/skins/content/dark/content.ts",
+        "content/scripts/tinymce/skins/content/default/content.css",
+        "content/scripts/tinymce/skins/content/default/content.js",
+        "content/scripts/tinymce/skins/content/default/content.min.css",
+        "content/scripts/tinymce/skins/content/default/content.min.ts",
+        "content/scripts/tinymce/skins/content/default/content.ts",
+        "content/scripts/tinymce/skins/content/document/content.css",
+        "content/scripts/tinymce/skins/content/document/content.js",
+        "content/scripts/tinymce/skins/content/document/content.min.css",
+        "content/scripts/tinymce/skins/content/document/content.min.ts",
+        "content/scripts/tinymce/skins/content/document/content.ts",
+        "content/scripts/tinymce/skins/content/tinymce-5-dark/content.css",
+        "content/scripts/tinymce/skins/content/tinymce-5-dark/content.js",
+        "content/scripts/tinymce/skins/content/tinymce-5-dark/content.min.css",
+        "content/scripts/tinymce/skins/content/tinymce-5-dark/content.min.ts",
+        "content/scripts/tinymce/skins/content/tinymce-5-dark/content.ts",
+        "content/scripts/tinymce/skins/content/tinymce-5/content.css",
+        "content/scripts/tinymce/skins/content/tinymce-5/content.js",
+        "content/scripts/tinymce/skins/content/tinymce-5/content.min.css",
+        "content/scripts/tinymce/skins/content/tinymce-5/content.min.ts",
+        "content/scripts/tinymce/skins/content/tinymce-5/content.ts",
+        "content/scripts/tinymce/skins/content/writer/content.css",
+        "content/scripts/tinymce/skins/content/writer/content.js",
+        "content/scripts/tinymce/skins/content/writer/content.min.css",
+        "content/scripts/tinymce/skins/content/writer/content.min.ts",
+        "content/scripts/tinymce/skins/content/writer/content.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.inline.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.inline.js",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.inline.min.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.inline.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.inline.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.js",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.min.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/content.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.js",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.min.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.shadowdom.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.shadowdom.js",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.shadowdom.min.css",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.shadowdom.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.shadowdom.ts",
+        "content/scripts/tinymce/skins/ui/oxide-dark/skin.ts",
+        "content/scripts/tinymce/skins/ui/oxide/content.css",
+        "content/scripts/tinymce/skins/ui/oxide/content.inline.css",
+        "content/scripts/tinymce/skins/ui/oxide/content.inline.js",
+        "content/scripts/tinymce/skins/ui/oxide/content.inline.min.css",
+        "content/scripts/tinymce/skins/ui/oxide/content.inline.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide/content.inline.ts",
+        "content/scripts/tinymce/skins/ui/oxide/content.js",
+        "content/scripts/tinymce/skins/ui/oxide/content.min.css",
+        "content/scripts/tinymce/skins/ui/oxide/content.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide/content.ts",
+        "content/scripts/tinymce/skins/ui/oxide/skin.css",
+        "content/scripts/tinymce/skins/ui/oxide/skin.js",
+        "content/scripts/tinymce/skins/ui/oxide/skin.min.css",
+        "content/scripts/tinymce/skins/ui/oxide/skin.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide/skin.shadowdom.css",
+        "content/scripts/tinymce/skins/ui/oxide/skin.shadowdom.js",
+        "content/scripts/tinymce/skins/ui/oxide/skin.shadowdom.min.css",
+        "content/scripts/tinymce/skins/ui/oxide/skin.shadowdom.min.ts",
+        "content/scripts/tinymce/skins/ui/oxide/skin.shadowdom.ts",
+        "content/scripts/tinymce/skins/ui/oxide/skin.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.inline.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.inline.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.inline.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.inline.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.inline.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/content.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.shadowdom.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.shadowdom.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.shadowdom.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.shadowdom.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.shadowdom.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5-dark/skin.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.inline.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.inline.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.inline.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.inline.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.inline.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/content.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.shadowdom.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.shadowdom.js",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.shadowdom.min.css",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.shadowdom.min.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.shadowdom.ts",
+        "content/scripts/tinymce/skins/ui/tinymce-5/skin.ts",
+        "content/scripts/tinymce/themes/silver/theme.js",
+        "content/scripts/tinymce/themes/silver/theme.min.js",
+        "content/scripts/tinymce/tinymce.d.ts",
+        "content/scripts/tinymce/tinymce.js",
+        "content/scripts/tinymce/tinymce.min.js",
+        "tinymce.8.12.0.nupkg.sha512",
+        "tinymce.nuspec"
+      ]
+    },
     "Tmds.DBus.Protocol/0.21.2": {
       "sha512": "ScSMrUrrw8px4kK1Glh0fZv/HQUlg1078bNXNPfRPKQ3WbRzV9HpsydYEOgSoMK5LWICMf2bMwIFH0pGjxjcMA==",
       "type": "package",
@@ -1440,33 +1694,40 @@
       "Avalonia.Diagnostics >= 11.3.0",
       "Avalonia.Fonts.Inter >= 11.3.0",
       "Avalonia.Themes.Fluent >= 11.3.0",
-      "YamlDotNet >= 16.3.0"
+      "YamlDotNet >= 16.3.0",
+      "tinymce >= 8.12.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\10837096\\.nuget\\packages\\": {}
+    "C:\\Users\\HP\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\10837096\\Downloads\\Copier\\Copier.csproj",
+      "projectUniqueName": "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj",
       "projectName": "Copier",
-      "projectPath": "C:\\Users\\10837096\\Downloads\\Copier\\Copier.csproj",
-      "packagesPath": "C:\\Users\\10837096\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\10837096\\Downloads\\Copier\\obj\\",
+      "projectPath": "C:\\Users\\HP\\Documents\\Copier\\Copier.csproj",
+      "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\HP\\Documents\\Copier\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\10837096\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -1481,11 +1742,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "9.0.100"
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Avalonia": {
@@ -1511,6 +1771,10 @@
           "YamlDotNet": {
             "target": "Package",
             "version": "[16.3.0, )"
+          },
+          "tinymce": {
+            "target": "Package",
+            "version": "[8.12.0, )"
           }
         },
         "imports": [
@@ -1524,30 +1788,12 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Host.win-x64",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   },

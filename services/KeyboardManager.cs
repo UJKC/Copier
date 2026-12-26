@@ -358,8 +358,14 @@ namespace copier.Services
         private void RemoveSelectedEntry(StackPanel selected)
         {
             var parent = selected.Parent as StackPanel;
-            if (parent == null)
+            if (parent == null) {
                 return;
+            }
+
+            if (selected.Tag is EntryPanelState state)
+            {
+                _entryManager.removeUniqueKey(state.UniqueKey);
+            }
 
             // Remove from UI
             parent.Children.Remove(selected);
@@ -388,6 +394,7 @@ namespace copier.Services
             var stack = _window.FindControl<StackPanel>("ItemsPanel")!;
             stack.Children.Clear();
             _entryManager.Panels.Clear();
+            _entryManager.removeAllUniqueKey();
         }
     }
 }

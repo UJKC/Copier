@@ -1,23 +1,39 @@
 using System.IO;
 using YamlDotNet.Serialization;
 using YamlDotNet.Serialization.NamingConventions;
+using copier.Helper;
 
 public class CopierConfig
 {
     public string Password { get; set; } = "";
+    public int Limit { get; set; } = 1024;
 }
 
 public static class CopierConfigService
 {
     public static CopierConfig Load(string path)
     {
+        AppFileLogger.AddText($"Loading config from: {path}");
+
+        if (!File.Exists(path))
+        {
+            var defaultConfig = new CopierConfig();
+            Save(path, defaultConfig);
+            return defaultConfig;
+        }
+
         var yaml = File.ReadAllText(path);
 
         var deserializer = new DeserializerBuilder()
             .WithNamingConvention(CamelCaseNamingConvention.Instance)
             .Build();
 
-        return deserializer.Deserialize<CopierConfig>(yaml);
+        var config = deserializer.Deserialize<CopierConfig>(yaml)
+                     ?? new CopierConfig();
+
+        AppFileLogger.AddText($"Loaded Limit: {config.Limit}");
+
+        return config;
     }
 
     public static void Save(string path, CopierConfig config)
@@ -27,6 +43,10 @@ public static class CopierConfigService
             .Build();
 
         var yaml = serializer.Serialize(config);
+
         File.WriteAllText(path, yaml);
+
+        AppFileLogger.AddText($"Config saved to: {path}");
+        AppFileLogger.AddText($"Saved Limit: {config.Limit}");
     }
 }
